@@ -63,7 +63,7 @@ sin internet ni licencias, con calidad verificable.
 | Requisitos verificados | % de requisitos cubiertos por una prueba que pasó | 23 de 24 (95.8 %); RNF-10 pendiente con usuario |
 | Calidad interna | Advertencias de compilación y Javadoc; regla de capas | 0 advertencias; regla cumplida |
 | Rendimiento | p95 de /api/menu < 200 ms; arranque < 3 s | 48 ms; 3 ms (equipo de desarrollo) |
-| CI/CD | Pipeline con 7 etapas + reversión | Configurado y probado localmente; ejecución en GitHub ✍ |
+| CI/CD | Pipeline con 7 etapas + reversión | Configurado y probado localmente; primera ejecución en GitHub con un control de calidad fallido, corrección en revisión ✍ |
 
 ## 4. Metodología
 - Proceso iterativo e incremental inspirado en Scrum, con un backlog priorizado (MoSCoW) y dos iteraciones.
@@ -114,13 +114,16 @@ Resultados reales:
   - reversión manual.
 - Los mismos scripts se ejecutaron localmente y sus registros están en `02_Gestion_CI_CD/Evidencias_de_Ejecucion/locales/`.
 - Se ejecutó un simulacro real de respaldo, reversión y restauración.
-- Las ejecuciones en GitHub se generan siguiendo la *Guía de evidencias*.
+- Primera ejecución en GitHub (17/12/2026 UTC): construcción y 53 pruebas correctas; el control de Javadoc falló con Java 17 y bloqueó el empaquetado. Las demás ejecuciones se generan siguiendo la *Guía de evidencias*.
 - Plan de despliegue, rollback, registro de liberación, acta de aceptación, defectos conocidos, plan de mantenimiento y hoja de ruta en *06_Mantenimiento*.
 
 ## 10. Declaración de uso de inteligencia artificial
 Se usó un asistente de IA (Claude, de Anthropic) como apoyo para:
 - generar borradores de código, pruebas, scripts, diagramas y documentos;
-- ejecutar localmente las pruebas y los simulacros cuyos registros se incluyen.
+- ejecutar localmente las pruebas y los simulacros cuyos registros se incluyen;
+- revisar los proyectos de dos compañeros, preparar las cuatro aportaciones con sus pruebas y publicarlas desde la
+  cuenta de la estudiante, con su autorización;
+- tomar las capturas de GitHub de la carpeta de colaboración y redactar el informe y su reflexión.
 
 **Lo que no se hizo con IA:**
 - no se inventaron entrevistas, resultados, commits de terceros ni contribuciones;
@@ -154,8 +157,13 @@ regresión.
 
 **CI/CD.** El pipeline hace más que compilar: si una prueba falla, ya no se empaqueta ni se publica la versión. Lo
 comprobé con un cambio a propósito. Bajé el umbral del nivel PLATA de 300 a 250 puntos, la prueba de niveles
-falló y la etapa de empaquetado ya no se ejecutó. Al revertir el cambio todo volvió a verde. Ese ejercicio me
-enseñó que las pruebas automáticas cuidan la versión que llega al usuario.
+falló y la etapa de empaquetado ya no se ejecutó. Al revertir el cambio todo volvió a verde. Ese ejercicio, que hice
+en mi computadora, me enseñó que las pruebas automáticas cuidan la versión que llega al usuario.
+
+Después, al subir el proyecto a GitHub, ocurrió un fallo que no planeé. Las 53 pruebas pasaron, pero el control de
+calidad encontró advertencias en el Javadoc que no habían salido en la revisión local, porque el pipeline usa Java 17
+y la revisión se había hecho con Java 21. El paquete no se creó. José Manuel me envió la corrección, que estoy
+revisando. Entendí que no basta con que funcione en mi máquina.
 
 **Lo que aprendí de las entrevistas.** Entrevisté a dos compañeros, Jocelyn Lara Jiménez y José Manuel Carpio
 Peña, como clientes de cafetería, y sus respuestas cambiaron cosas del sistema:

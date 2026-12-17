@@ -1,0 +1,188 @@
+Ejecución 49955671041 · commit 14abeff · 17/12/2026 02:01 UTC · https://github.com/evelincabrera139-bit/proyecto_integrador_final/actions/runs/49955671041
+
+[FALLA] Javadoc con advertencias (ver build/reportes/javadoc.txt)
+[OK]   Sin secretos detectados
+[OK]   El dominio no depende de web, aplicación ni persistencia
+[OK]   Interfaz sin innerHTML, eval ni scripts en línea
+[OK]   Todas las clases tienen 500 líneas o menos
+[OK]   Sin dependencias externas en tiempo de ejecución
+
+=== javadoc.txt (artefacto informe-calidad) ===
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/config/Configuracion.java:37: warning: no @param for host
+    public Configuracion {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/config/Configuracion.java:37: warning: no @param for puerto
+    public Configuracion {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/config/Configuracion.java:37: warning: no @param for carpetaDatos
+    public Configuracion {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/config/Configuracion.java:37: warning: no @param for minutosSesion
+    public Configuracion {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/config/Configuracion.java:37: warning: no @param for intentosMaximos
+    public Configuracion {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/config/Configuracion.java:37: warning: no @param for minutosBloqueo
+    public Configuracion {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/config/Configuracion.java:37: warning: no @param for iteracionesHash
+    public Configuracion {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/personal/Empleado.java:20: warning: no @param for usuario
+    public Empleado {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/personal/Empleado.java:20: warning: no @param for nombre
+    public Empleado {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/personal/Empleado.java:20: warning: no @param for rol
+    public Empleado {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/personal/Empleado.java:20: warning: no @param for hashContrasena
+    public Empleado {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/pedidos/LineaPedido.java:20: warning: no @param for productoId
+    public LineaPedido {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/pedidos/LineaPedido.java:20: warning: no @param for descripcion
+    public LineaPedido {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/pedidos/LineaPedido.java:20: warning: no @param for extras
+    public LineaPedido {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/pedidos/LineaPedido.java:20: warning: no @param for cantidad
+    public LineaPedido {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/pedidos/LineaPedido.java:20: warning: no @param for precioUnitarioCentavos
+    public LineaPedido {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/MenuDTO.java:16: warning: no @param for productos
+    public MenuDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/MenuDTO.java:16: warning: no @param for extras
+    public MenuDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for id
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for cliente
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for paraLlevar
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for lineas
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for subtotal
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for descuento
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for total
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for totalCentavos
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for ivaIncluido
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for estado
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for hora
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for accionSiguiente
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for puedeCancelarse
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/PedidoDTO.java:30: warning: no @param for puntosOtorgados
+    public PedidoDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/menu/Producto.java:19: warning: no @param for id
+    public Producto {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/menu/Producto.java:19: warning: no @param for nombre
+    public Producto {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/menu/Producto.java:19: warning: no @param for categoria
+    public Producto {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/menu/Producto.java:19: warning: no @param for precioCentavos
+    public Producto {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/menu/Producto.java:19: warning: no @param for disponible
+    public Producto {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/ReporteDTO.java:23: warning: no @param for dia
+    public ReporteDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/ReporteDTO.java:23: warning: no @param for pedidosEntregados
+    public ReporteDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/ReporteDTO.java:23: warning: no @param for pedidosCancelados
+    public ReporteDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/ReporteDTO.java:23: warning: no @param for pedidosEnCurso
+    public ReporteDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/ReporteDTO.java:23: warning: no @param for ventas
+    public ReporteDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/ReporteDTO.java:23: warning: no @param for ivaIncluido
+    public ReporteDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/ReporteDTO.java:23: warning: no @param for ticketPromedio
+    public ReporteDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/ReporteDTO.java:23: warning: no @param for masVendidos
+    public ReporteDTO {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/reportes/ReporteVentas.java:25: warning: no @param for dia
+    public ReporteVentas {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/reportes/ReporteVentas.java:25: warning: no @param for pedidosEntregados
+    public ReporteVentas {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/reportes/ReporteVentas.java:25: warning: no @param for pedidosCancelados
+    public ReporteVentas {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/reportes/ReporteVentas.java:25: warning: no @param for pedidosEnCurso
+    public ReporteVentas {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/reportes/ReporteVentas.java:25: warning: no @param for ventasCentavos
+    public ReporteVentas {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/reportes/ReporteVentas.java:25: warning: no @param for ivaIncluidoCentavos
+    public ReporteVentas {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/reportes/ReporteVentas.java:25: warning: no @param for ticketPromedioCentavos
+    public ReporteVentas {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/dominio/reportes/ReporteVentas.java:25: warning: no @param for masVendidos
+    public ReporteVentas {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/SolicitudLinea.java:17: warning: no @param for productoId
+    public SolicitudLinea {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/SolicitudLinea.java:17: warning: no @param for cantidad
+    public SolicitudLinea {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/SolicitudLinea.java:17: warning: no @param for extras
+    public SolicitudLinea {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/SolicitudPedido.java:17: warning: no @param for clienteId
+    public SolicitudPedido {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/SolicitudPedido.java:17: warning: no @param for paraLlevar
+    public SolicitudPedido {
+           ^
+/home/runner/work/proyecto_integrador_final/proyecto_integrador_final/03_Software/src/main/java/com/thebear/cafeteria/aplicacion/dto/SolicitudPedido.java:17: warning: no @param for lineas
+    public SolicitudPedido {
+           ^
+59 warnings
