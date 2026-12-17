@@ -49,7 +49,7 @@ cd 03_Software
 |---|---|
 | Requisitos (JDK 17+), compilar, configurar (`config/aplicacion.properties` o variables `THEBEAR_*`), ejecutar y probar | [`03_Software/README.md`](03_Software/README.md) |
 | Instalar el paquete en un equipo, respaldar y revertir | [`Plan_de_Despliegue.pdf`](02_Gestion_CI_CD/Plan_de_Despliegue.pdf), [`Plan_de_Rollback.pdf`](02_Gestion_CI_CD/Plan_de_Rollback.pdf) |
-| Paquete instalable (JAR + ZIP + SHA-256) | Release `v1.0.0` del repositorio ✍ |
+| Paquete instalable (JAR + ZIP + SHA-256) | [Release `v1.0.0`](https://github.com/evelincabrera139-bit/proyecto_integrador_final/releases/tag/v1.0.0) |
 
 El sistema **se entrega sin contraseñas**: antes del primer uso se asignan con `--cambiar-contrasena`.
 
@@ -75,9 +75,9 @@ El sistema **se entrega sin contraseñas**: antes del primer uso se asignan con 
 
 | Hecho y verificado (al 17/12/2026) | Pendiente del estudiante (✍) |
 |---|---|
-| Código, 53 pruebas en verde y 6/6 controles de calidad, en local y en GitHub Actions con Java 17 | Release v1.0.0 y reversión en Actions |
-| Paquete, prueba de humo, simulacro de respaldo y reversión | Verificación personal (Documento integrador §10) y aceptación de la versión |
-| Issues, PR revisados, fallo controlado y corrección en GitHub ([capturas](02_Gestion_CI_CD/Evidencias_de_Ejecucion)) | Validación con un usuario real (CP-21) |
+| Código, 53 pruebas en verde y 6/6 controles de calidad, en local y en GitHub Actions con Java 17 | Verificación personal (Documento integrador §10) |
+| Paquete, prueba de humo, simulacro de respaldo y reversión | Aceptación de la versión |
+| Issues, PR revisados, fallo controlado, Release v1.0.0 y reversión en GitHub ([capturas](02_Gestion_CI_CD/Evidencias_de_Ejecucion)) | Validación con un usuario real (CP-21) |
 | Documentos, diagramas y Excel con resultados reales | Capturas de las 2 entrevistas realizadas ([guía](01_Documentacion_Tecnica/03_Ingenieria_de_Requisitos/Entrevistas/Guia_de_Entrevista.md)) |
 | 4 aportaciones a 2 compañeros: 2 integradas y 2 en revisión; 2 aportaciones recibidas e integradas | Registrar la respuesta de Leonardo |
 

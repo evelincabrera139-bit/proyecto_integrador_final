@@ -97,8 +97,8 @@ debe ajustarlas a sus fechas reales.
 |---|---|
 | Backlog priorizado | `03_Ingenieria_de_Requisitos/Backlog.xlsx` (MoSCoW, puntos, estado) |
 | Iteraciones con incremento | Historial de commits por etapa: estructura → persistencia → aplicación → web → pruebas → refactorización → CI/CD |
-| Ramas e integración | Rama `refactor/patron-estado` integrada con merge; PR con revisión ✍ |
-| Seguimiento | Issues con plantillas ✍ y tablero del repositorio |
+| Ramas e integración | Rama `refactor/patron-estado` integrada con merge; PR #9 y #10 revisados e integrados |
+| Seguimiento | Issues #11 a #13 y PR del repositorio |
 | Definición de terminado | Pipeline: compila, pruebas, calidad |
 
 ## 7. Gestión de la configuración

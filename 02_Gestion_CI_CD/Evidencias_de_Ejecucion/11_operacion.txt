@@ -1,0 +1,192 @@
+﻿2026-12-17T18:31:23.2019048Z Current runner version: '2.338.2'
+2026-12-17T18:31:23.2041977Z ##[group]Runner Image Provisioner
+2026-12-17T18:31:23.2042746Z Hosted Compute Agent
+2026-12-17T18:31:23.2043291Z Version: 20261111.635
+2026-12-17T18:31:23.2043824Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-17T18:31:23.2044429Z Build Date: 2026-11-11T01:49:01Z
+2026-12-17T18:31:23.2045079Z Worker ID: {16e0df2d-3ec6-43a0-ad80-212810495f0e}
+2026-12-17T18:31:23.2045664Z Region: westus3
+2026-12-17T18:31:23.2046108Z Cloud: Azure
+2026-12-17T18:31:23.2046646Z ##[endgroup]
+2026-12-17T18:31:23.2048051Z ##[group]Operating System
+2026-12-17T18:31:23.2048642Z Ubuntu
+2026-12-17T18:31:23.2049086Z 26.04.1
+2026-12-17T18:31:23.2049496Z LTS
+2026-12-17T18:31:23.2049977Z ##[endgroup]
+2026-12-17T18:31:23.2050442Z ##[group]Runner Image
+2026-12-17T18:31:23.2051006Z Image: ubuntu-26.04
+2026-12-17T18:31:23.2051487Z Version: 20261129.15.1
+2026-12-17T18:31:23.2052350Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-17T18:31:23.2053899Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-17T18:31:23.2054779Z ##[endgroup]
+2026-12-17T18:31:23.2055730Z ##[group]GITHUB_TOKEN Permissions
+2026-12-17T18:31:23.2057481Z Contents: read
+2026-12-17T18:31:23.2057999Z Metadata: read
+2026-12-17T18:31:23.2058498Z ##[endgroup]
+2026-12-17T18:31:23.2060805Z Secret source: Actions
+2026-12-17T18:31:23.2061607Z Cache mode: write
+2026-12-17T18:31:23.2062279Z Prepare workflow directory
+2026-12-17T18:31:23.2458305Z Prepare all required actions
+2026-12-17T18:31:23.2520448Z Getting action download info
+2026-12-17T18:31:23.6442238Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-17T18:31:23.7211972Z Download action repository 'actions/setup-java@v4' (SHA:cf277c60eb25467037889841efdb72551f06f6c3)
+2026-12-17T18:31:24.5716239Z Complete job name: 7 · Operación (verificación de la versión liberada)
+﻿2026-12-17T18:31:24.6706606Z ##[group]Run actions/checkout@v4
+2026-12-17T18:31:24.6708092Z with:
+2026-12-17T18:31:24.6709047Z   repository: evelincabrera139-bit/proyecto_integrador_final
+2026-12-17T18:31:24.6716443Z   token: ***
+2026-12-17T18:31:24.6717188Z   ssh-strict: true
+2026-12-17T18:31:24.6718051Z   ssh-user: git
+2026-12-17T18:31:24.6718825Z   persist-credentials: true
+2026-12-17T18:31:24.6719663Z   clean: true
+2026-12-17T18:31:24.6720442Z   sparse-checkout-cone-mode: true
+2026-12-17T18:31:24.6721349Z   fetch-depth: 1
+2026-12-17T18:31:24.6722097Z   fetch-tags: false
+2026-12-17T18:31:24.6722857Z   show-progress: true
+2026-12-17T18:31:24.6723645Z   lfs: false
+2026-12-17T18:31:24.6724354Z   submodules: false
+2026-12-17T18:31:24.6725126Z   set-safe-directory: true
+2026-12-17T18:31:24.6726000Z   allow-unsafe-pr-checkout: false
+2026-12-17T18:31:24.6727098Z env:
+2026-12-17T18:31:24.6727892Z   JAVA_VERSION: 17
+2026-12-17T18:31:24.6728633Z ##[endgroup]
+2026-12-17T18:31:24.9339495Z Syncing repository: evelincabrera139-bit/proyecto_integrador_final
+2026-12-17T18:31:24.9342384Z ##[group]Getting Git version info
+2026-12-17T18:31:24.9343833Z Working directory is '/home/runner/work/proyecto_integrador_final/proyecto_integrador_final'
+2026-12-17T18:31:24.9401409Z [command]/usr/bin/git version
+2026-12-17T18:31:24.9459418Z git version 2.56.1
+2026-12-17T18:31:24.9465910Z ##[endgroup]
+2026-12-17T18:31:24.9481569Z Temporarily overriding HOME='/home/runner/work/_temp/922efd4e-7306-47e5-9a2c-3004e018c556' before making global git config changes
+2026-12-17T18:31:24.9485418Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-17T18:31:24.9489169Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/proyecto_integrador_final/proyecto_integrador_final
+2026-12-17T18:31:24.9554244Z Deleting the contents of '/home/runner/work/proyecto_integrador_final/proyecto_integrador_final'
+2026-12-17T18:31:24.9557885Z ##[group]Initializing the repository
+2026-12-17T18:31:24.9563619Z [command]/usr/bin/git init /home/runner/work/proyecto_integrador_final/proyecto_integrador_final
+2026-12-17T18:31:24.9731007Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-17T18:31:24.9733786Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-17T18:31:24.9736219Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-17T18:31:24.9738360Z hint: call:
+2026-12-17T18:31:24.9739452Z hint:
+2026-12-17T18:31:24.9740797Z hint: 	git config --global init.defaultBranch <name>
+2026-12-17T18:31:24.9742429Z hint:
+2026-12-17T18:31:24.9743968Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-17T18:31:24.9746432Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-17T18:31:24.9759499Z hint:
+2026-12-17T18:31:24.9760793Z hint: 	git branch -m <name>
+2026-12-17T18:31:24.9762087Z hint:
+2026-12-17T18:31:24.9763911Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-17T18:31:24.9779765Z Initialized empty Git repository in /home/runner/work/proyecto_integrador_final/proyecto_integrador_final/.git/
+2026-12-17T18:31:24.9785098Z [command]/usr/bin/git remote add origin https://github.com/evelincabrera139-bit/proyecto_integrador_final
+2026-12-17T18:31:24.9840150Z ##[endgroup]
+2026-12-17T18:31:24.9841627Z ##[group]Disabling automatic garbage collection
+2026-12-17T18:31:24.9843349Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-17T18:31:24.9975882Z ##[endgroup]
+2026-12-17T18:31:24.9977720Z ##[group]Setting up auth
+2026-12-17T18:31:24.9982145Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-17T18:31:25.0020400Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-17T18:31:25.1097985Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-17T18:31:25.1134265Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-17T18:31:25.1385034Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-17T18:31:25.1419091Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-17T18:31:25.1683876Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-17T18:31:25.1728516Z ##[endgroup]
+2026-12-17T18:31:25.1730704Z ##[group]Fetching the repository
+2026-12-17T18:31:25.1740331Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +ddbc669f6715c504cf85c75c358f4de9a5e6b4fe:refs/tags/v1.0.0
+2026-12-17T18:31:26.4978602Z From https://github.com/evelincabrera139-bit/proyecto_integrador_final
+2026-12-17T18:31:26.4980645Z  * [new ref]         ddbc669f6715c504cf85c75c358f4de9a5e6b4fe -> v1.0.0
+2026-12-17T18:31:26.4983324Z ##[endgroup]
+2026-12-17T18:31:26.4984018Z ##[group]Determining the checkout info
+2026-12-17T18:31:26.4988546Z ##[endgroup]
+2026-12-17T18:31:26.4991972Z [command]/usr/bin/git sparse-checkout disable
+2026-12-17T18:31:26.5047866Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-17T18:31:26.5080583Z ##[group]Checking out the ref
+2026-12-17T18:31:26.5085054Z [command]/usr/bin/git checkout --progress --force refs/tags/v1.0.0
+2026-12-17T18:31:26.6715935Z Note: switching to 'refs/tags/v1.0.0'.
+2026-12-17T18:31:26.6716575Z 
+2026-12-17T18:31:26.6716911Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-17T18:31:26.6717857Z changes and commit them, and you can discard any commits you make in this
+2026-12-17T18:31:26.6718560Z state without impacting any branches by switching back to a branch.
+2026-12-17T18:31:26.6719465Z 
+2026-12-17T18:31:26.6719901Z If you want to create a new branch to retain commits you create, you may
+2026-12-17T18:31:26.6720630Z do so (now or later) by using -c with the switch command. Example:
+2026-12-17T18:31:26.6722468Z 
+2026-12-17T18:31:26.6722811Z   git switch -c <new-branch-name>
+2026-12-17T18:31:26.6723129Z 
+2026-12-17T18:31:26.6723325Z Or undo this operation with:
+2026-12-17T18:31:26.6723594Z 
+2026-12-17T18:31:26.6723761Z   git switch -
+2026-12-17T18:31:26.6723995Z 
+2026-12-17T18:31:26.6724325Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-17T18:31:26.6724770Z 
+2026-12-17T18:31:26.6725535Z HEAD is now at ddbc669 Integra SC-08 y SC-09, evidencias de GitHub Actions y documentos de la versión 1.0.0
+2026-12-17T18:31:26.6743193Z ##[endgroup]
+2026-12-17T18:31:26.6795973Z [command]/usr/bin/git log -1 --format=%H
+2026-12-17T18:31:26.6823243Z ddbc669f6715c504cf85c75c358f4de9a5e6b4fe
+﻿2026-12-17T18:31:26.7104385Z ##[group]Run actions/setup-java@v4
+2026-12-17T18:31:26.7104765Z with:
+2026-12-17T18:31:26.7105024Z   distribution: temurin
+2026-12-17T18:31:26.7105276Z   java-version: 17
+2026-12-17T18:31:26.7105517Z   java-package: jdk
+2026-12-17T18:31:26.7105764Z   check-latest: false
+2026-12-17T18:31:26.7106015Z   server-id: github
+2026-12-17T18:31:26.7106266Z   server-username: GITHUB_ACTOR
+2026-12-17T18:31:26.7106557Z   server-password: GITHUB_TOKEN
+2026-12-17T18:31:26.7106855Z   overwrite-settings: true
+2026-12-17T18:31:26.7107127Z   job-status: success
+2026-12-17T18:31:26.7109459Z   token: ***
+2026-12-17T18:31:26.7109709Z env:
+2026-12-17T18:31:26.7109934Z   JAVA_VERSION: 17
+2026-12-17T18:31:26.7110176Z ##[endgroup]
+2026-12-17T18:31:26.8716571Z ##[warning]setup-java v4 is deprecated and will no longer receive updates. Please migrate to actions/setup-java@v5.
+2026-12-17T18:31:26.8728539Z (node:2109) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-17T18:31:26.8729418Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-17T18:31:26.8730246Z ##[group]Installed distributions
+2026-12-17T18:31:26.8732291Z Resolved Java 17.0.21+2 from tool-cache
+2026-12-17T18:31:26.8732644Z Setting Java 17.0.21+2 as the default
+2026-12-17T18:31:26.8733016Z Creating toolchains.xml for JDK version 17 from temurin
+2026-12-17T18:31:26.8751664Z Writing to /home/runner/.m2/toolchains.xml
+2026-12-17T18:31:26.8752442Z 
+2026-12-17T18:31:26.8752649Z Java configuration:
+2026-12-17T18:31:26.8753029Z   Distribution: temurin
+2026-12-17T18:31:26.8753435Z   Version: 17.0.21+2
+2026-12-17T18:31:26.8753941Z   Path: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-17T18:31:26.8754367Z 
+2026-12-17T18:31:26.8754888Z ##[endgroup]
+2026-12-17T18:31:26.8771911Z Creating settings.xml with server-id: github
+2026-12-17T18:31:26.8800381Z Writing to /home/runner/.m2/settings.xml
+﻿2026-12-17T18:31:26.8961811Z ##[group]Run gh release download "$GITHUB_REF_NAME" --pattern "*.jar" --dir build/operacion
+2026-12-17T18:31:26.8963068Z ^[[36;1mgh release download "$GITHUB_REF_NAME" --pattern "*.jar" --dir build/operacion^[[0m
+2026-12-17T18:31:26.8964138Z ^[[36;1m./scripts/prueba-humo.sh "$(ls build/operacion/*.jar)" 18082 | tee build/operacion/verificacion.txt^[[0m
+2026-12-17T18:31:26.8965186Z ^[[36;1mecho "### Versión $GITHUB_REF_NAME en operación" >> "$GITHUB_STEP_SUMMARY"^[[0m
+2026-12-17T18:31:26.8966068Z ^[[36;1msed 's/^/    /' build/operacion/verificacion.txt >> "$GITHUB_STEP_SUMMARY"^[[0m
+2026-12-17T18:31:26.9017793Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+2026-12-17T18:31:26.9018489Z env:
+2026-12-17T18:31:26.9018875Z   JAVA_VERSION: 17
+2026-12-17T18:31:26.9019444Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-17T18:31:26.9020261Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+2026-12-17T18:31:26.9024370Z   GH_TOKEN: ***
+2026-12-17T18:31:26.9024881Z ##[endgroup]
+2026-12-17T18:31:28.5871876Z === Prueba de humo de thebear-cafeteria-1.0.0.jar en el puerto 18082 ===
+2026-12-17T18:31:28.5953460Z GET /api/salud → {"estado":"OK","pedidosRegistrados":0,"version":"1.0.0"}
+2026-12-17T18:31:28.6174767Z GET /api/menu → 12 productos
+2026-12-17T18:31:28.6260316Z GET /api/pedidos sin sesión → 401 (se espera 401)
+2026-12-17T18:31:28.6294609Z [OK] La versión 1.0.0 funciona.
+﻿2026-12-17T18:31:28.6479421Z Post job cleanup.
+2026-12-17T18:31:28.7715915Z (node:2199) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-17T18:31:28.7716865Z (Use `node --trace-deprecation ...` to show where the warning was created)
+﻿2026-12-17T18:31:28.7874120Z Post job cleanup.
+2026-12-17T18:31:28.8783738Z [command]/usr/bin/git version
+2026-12-17T18:31:28.8853262Z git version 2.56.1
+2026-12-17T18:31:28.8898361Z Temporarily overriding HOME='/home/runner/work/_temp/4ea51b15-e76a-4403-8bb6-67cfe3ecb87a' before making global git config changes
+2026-12-17T18:31:28.8899597Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-17T18:31:28.8906663Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/proyecto_integrador_final/proyecto_integrador_final
+2026-12-17T18:31:28.8961975Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-17T18:31:28.9014418Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-17T18:31:28.9496756Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-17T18:31:28.9533823Z http.https://github.com/.extraheader
+2026-12-17T18:31:28.9570766Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-17T18:31:28.9623614Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-17T18:31:28.9956930Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-17T18:31:29.0000976Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+﻿2026-12-17T18:31:29.0420506Z Cleaning up orphan processes
+2026-12-17T18:31:29.0784113Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-java@v4. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

@@ -63,7 +63,7 @@ sin internet ni licencias, con calidad verificable.
 | Requisitos verificados | % de requisitos cubiertos por una prueba que pasó | 23 de 24 (95.8 %); RNF-10 pendiente con usuario |
 | Calidad interna | Advertencias de compilación y Javadoc; regla de capas | 0 advertencias; regla cumplida |
 | Rendimiento | p95 de /api/menu < 200 ms; arranque < 3 s | 48 ms; 3 ms (equipo de desarrollo) |
-| CI/CD | Pipeline con 7 etapas + reversión | Configurado y probado localmente; pipeline en verde en GitHub Actions el 17/12/2026, después de corregir un fallo de Javadoc |
+| CI/CD | Pipeline con 7 etapas + reversión | Configurado y probado localmente; 7 etapas en verde en GitHub Actions y Release v1.0.0 publicada (17/12/2026), después de corregir un fallo de Javadoc |
 
 ## 4. Metodología
 - Proceso iterativo e incremental inspirado en Scrum, con un backlog priorizado (MoSCoW) y dos iteraciones.
@@ -116,6 +116,7 @@ Resultados reales:
 - Se ejecutó un simulacro real de respaldo, reversión y restauración.
 - Primera ejecución en GitHub (17/12/2026 UTC): construcción y 53 pruebas correctas; el control de Javadoc falló con Java 17 y bloqueó el empaquetado. Con las aportaciones de José Manuel Carpio Peña (SC-08 y SC-09) `main` quedó en verde.
 - El fallo controlado se repitió en GitHub: con el umbral de PLATA en 250 falló una prueba de 53 y no se empaquetó; al revertirlo, todo pasó. Capturas en `02_Gestion_CI_CD/Evidencias_de_Ejecucion/`.
+- [Release v1.0.0](https://github.com/evelincabrera139-bit/proyecto_integrador_final/releases/tag/v1.0.0) publicada el 17/12/2026 con JAR, ZIP y SHA-256. La reversión manual en Actions instaló y verificó esa versión.
 - Plan de despliegue, rollback, registro de liberación, acta de aceptación, defectos conocidos, plan de mantenimiento y hoja de ruta en *06_Mantenimiento*.
 
 ## 10. Declaración de uso de inteligencia artificial

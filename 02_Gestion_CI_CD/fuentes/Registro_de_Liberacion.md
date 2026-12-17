@@ -9,11 +9,11 @@
 | Producto | The Bear · Sistema de cafetería |
 | Versión | 1.0.0 |
 | Tipo | Primera versión (MAJOR) |
-| Etiqueta Git | `v1.0.0` ✍ (se crea al seguir la Guía de evidencias, paso 6) |
-| Commit liberado | ✍ hash del commit etiquetado |
-| URL de la Release | ✍ https://github.com/USUARIO/REPO/releases/tag/v1.0.0 |
-| Ejecución del pipeline | ✍ URL de la ejecución con las 7 etapas en verde |
-| Fecha | ✍ |
+| Etiqueta Git | `v1.0.0` |
+| Commit liberado | `ddbc669f6715c504cf85c75c358f4de9a5e6b4fe` |
+| URL de la Release | <https://github.com/evelincabrera139-bit/proyecto_integrador_final/releases/tag/v1.0.0> |
+| Ejecución del pipeline | <https://github.com/evelincabrera139-bit/proyecto_integrador_final/actions/runs/50126718040> (7 etapas en verde) |
+| Fecha | 17/12/2026 |
 | Responsable | Evelin Cabrera Cabello |
 
 ## 2. Contenido
@@ -24,8 +24,8 @@ contraseñas y pipeline CI/CD.
 
 | Artefacto | SHA-256 |
 |---|---|
-| thebear-cafeteria-1.0.0.jar | ✍ copiar de `SHA256SUMS.txt` de la Release |
-| thebear-cafeteria-1.0.0.zip | ✍ |
+| thebear-cafeteria-1.0.0.jar | `fbaa9645e0679bc7fbc68f6fc1733ade73afd694b05d7af2aadd677c58a1018a` |
+| thebear-cafeteria-1.0.0.zip | `bfe43d92d961b83a4cf924f54f227af086e2c3eff6198a88eb88d6eda75aa112` |
 
 > Los SHA-256 cambian en cada construcción porque el JAR incluye fechas; por eso se registran los de la Release.
 
@@ -33,11 +33,11 @@ contraseñas y pipeline CI/CD.
 
 | Verificación | Resultado local (16/12/2026) | Resultado en GitHub Actions |
 |---|---|---|
-| Compilación sin advertencias | OK | ✍ |
-| Pruebas automatizadas | 53/53 en verde | ✍ |
-| Controles de calidad y seguridad | 6/6 OK | ✍ |
-| Prueba de humo del paquete | OK | ✍ |
-| Simulacro de respaldo y reversión | OK | ✍ (reversión manual) |
+| Compilación sin advertencias | OK | OK (17/12/2026) |
+| Pruebas automatizadas | 53/53 en verde | 53/53 en verde |
+| Controles de calidad y seguridad | 6/6 OK | 6/6 OK |
+| Prueba de humo del paquete | OK | OK, en empaquetado, despliegue y operación |
+| Simulacro de respaldo y reversión | OK | Reversión manual OK ([ejecución](https://github.com/evelincabrera139-bit/proyecto_integrador_final/actions/runs/50127119399)); el respaldo solo se probó en local |
 | Prueba de usabilidad con usuario (CP-21) | No ejecutada | — |
 
 ## 5. Defectos conocidos en esta versión

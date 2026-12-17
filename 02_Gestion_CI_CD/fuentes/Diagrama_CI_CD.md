@@ -39,4 +39,4 @@ Archivo de configuración: `.github/workflows/ci-cd.yml`. Fuente editable del di
 | Ejecución local de los mismos scripts (compilar, probar, calidad, empaquetar, humo) | ✔ 16/12/2026, `Evidencias_de_Ejecucion/locales/` |
 | Fallo controlado reproducido localmente | ✔ 16/12/2026 |
 | Simulacro de respaldo, reversión y restauración | ✔ 16/12/2026 |
-| Ejecuciones en GitHub Actions (éxito, falla, corrección, release, despliegue, reversión) | ✍ Se generan al subir el repositorio: *Guia_de_Evidencias_CI_CD.md* |
+| Ejecuciones en GitHub Actions (éxito, falla, corrección, release, despliegue, reversión) | ✔ 17/12/2026, `Evidencias_de_Ejecucion/`, archivos 01 a 12 |

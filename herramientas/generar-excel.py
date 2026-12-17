@@ -104,7 +104,7 @@ def backlog():
         ("T-02", "Cambio de contraseñas del personal por línea de comandos", "RNF-02", "Must", 2, "Iteración 2", "Terminado", "Prueba cambiaLaContrasenaDeUnEmpleado"),
         ("T-03", "Pipeline CI/CD con liberación, despliegue y reversión", "RNF-08", "Must", 5, "Iteración 2", "Terminado", "YAML válido; scripts ejecutados localmente"),
         ("T-04", "Diagramas, SDD y documentación técnica", "—", "Must", 5, "Iteración 2", "Terminado", "PDF y diagramas generados"),
-        ("T-05", "Subir a GitHub, issues, PR revisado, ejecuciones y release v1.0.0", "—", "Must", 3, "Iteración 2", "✍ Pendiente", "Guía de evidencias pasos 1-7"),
+        ("T-05", "Subir a GitHub, issues, PR revisado, ejecuciones y release v1.0.0", "—", "Must", 3, "Iteración 2", "Terminado", "Issues #11 a #13, PR #9, #10 y #14, Release v1.0.0 (17/12/2026)"),
         ("T-06", "Validar requisitos y usabilidad con un usuario real (CP-21)", "RNF-10", "Must", 2, "Iteración 2", "✍ Pendiente", "Acta de validación"),
         ("T-07", "Video demostrativo (≤ 3 min, 720p)", "—", "Must", 2, "Iteración 2", "Terminado", "06_Video_Demostrativo/Demostracion.mp4"),
         ("T-08", "4 contribuciones a repositorios de 2 compañeros", "—", "Must", 3, "Iteración 2", "En curso", "PR #7 y #8 (Berserker), #51 y #52 (SIGSOP-Lab) enviados el 17/12/2026; #51 y #52 aprobados e integrados; #7 y #8 en espera de revisión. Informe de colaboración"),
@@ -213,8 +213,8 @@ def registro():
 
     acept = [("1. RF Must verificados", "Trazabilidad / Resultados", f'=IF(COUNTIF(Trazabilidad!F2:F14,"No")=0,"Sí","No")'),
              ("2. Sin defectos críticos o altos abiertos", "Defectos", '=IF(COUNTIFS(Defectos!C2:C100,"Alta",Defectos!F2:F100,"Abierto")+COUNTIFS(Defectos!C2:C100,"Crítica",Defectos!F2:F100,"Abierto")=0,"Sí","No")'),
-             ("3. Pipeline completo y Release publicada", "Capturas 09 y 10", "✍"),
-             ("4. Respaldo y reversión probados", "Simulacro local OK; reversión en Actions", "✍"),
+             ("3. Pipeline completo y Release publicada", "Capturas 09 y 10 (17/12/2026)", "Sí"),
+             ("4. Respaldo y reversión probados", "Simulacro local y reversión en Actions (captura 12)", "Sí"),
              ("5. Escenario con usuario (CP-21)", "Resultados CP-21", '=IF(INDEX(Resultados!E2:E100,MATCH("CP-21",Resultados!A2:A100,0))="Pasó","Sí","No")'),
              ("Decisión de aceptación", "Liberacion_y_Mantenimiento.pdf §3", "✍"),
              ("Usuario que acepta / fecha", "", "✍")]

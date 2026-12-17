@@ -37,7 +37,9 @@ El trabajo realiza estos pasos:
 - instala desde el ZIP;
 - ejecuta la prueba de humo, que muestra la versión en el resumen.
 
-Evidencia: ✍ captura 12 (Guía de evidencias, paso 7).
+Evidencia: [ejecución del 17/12/2026](https://github.com/evelincabrera139-bit/proyecto_integrador_final/actions/runs/50127119399), captura y registro `12_rollback_v1.0.0`. Descargó la v1.0.0, verificó su
+SHA-256, la instaló y respondió con la versión 1.0.0. Como todavía no existe una versión posterior, esta ejecución
+prueba el mecanismo; el cambio entre dos versiones se probó en el simulacro local (§4).
 
 ## 4. Prueba del plan
 Simulacro local ejecutado el 16/12/2026 con `02_Gestion_CI_CD/scripts/simulacro-respaldo-y-reversion.sh`:
