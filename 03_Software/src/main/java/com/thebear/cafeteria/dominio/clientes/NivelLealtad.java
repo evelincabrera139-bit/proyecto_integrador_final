@@ -9,7 +9,7 @@ public enum NivelLealtad {
     BRONCE(0, 0),
 
     /** De 300 a 999 puntos: 5 % de descuento. */
-    PLATA(250, 5),
+    PLATA(300, 5),
 
     /** 1000 puntos o más: 10 % de descuento. */
     ORO(1_000, 10);
