@@ -77,8 +77,8 @@ El sistema **se entrega sin contraseñas**: antes del primer uso se asignan con 
 |---|---|
 | Código, 53 pruebas en verde y 6/6 controles de calidad, en local y en GitHub Actions con Java 17 | Verificación personal (Documento integrador §10) |
 | Paquete, prueba de humo, simulacro de respaldo y reversión | Aceptación de la versión por un usuario |
-| Issues, PR revisados, fallo controlado, Release v1.0.0 y reversión en GitHub ([capturas](02_Gestion_CI_CD/Evidencias_de_Ejecucion)) | Repetir CP-21 con una persona nueva (reportado: 5 min; meta ≤ 3) |
-| Documentos, diagramas y Excel con resultados reales | Captura de la entrevista 1 (la 2 ya está) ([guía](01_Documentacion_Tecnica/03_Ingenieria_de_Requisitos/Entrevistas/Guia_de_Entrevista.md)) |
+| Issues, PR revisados, fallo controlado, Release v1.0.0 y reversión en GitHub ([capturas](02_Gestion_CI_CD/Evidencias_de_Ejecucion)) | Horas reales por iteración (Plan del proyecto §7.1) |
+| Documentos, diagramas y Excel con resultados reales | Repetir CP-21 con una persona nueva (reportado: 5 min; meta ≤ 3) |
 | 4 aportaciones a 2 compañeros: 2 integradas y 2 en revisión; 2 aportaciones recibidas e integradas | Registrar la respuesta de Leonardo |
 
 Nada marcado con ✍ debe llenarse con datos inventados.
