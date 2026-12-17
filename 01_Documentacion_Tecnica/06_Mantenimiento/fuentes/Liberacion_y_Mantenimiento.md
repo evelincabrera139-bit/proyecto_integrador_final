@@ -41,7 +41,7 @@ Criterios de aceptación de la versión:
 | 2. Sin defectos críticos/altos abiertos | Hoja *Defectos*: DEF-01 a DEF-06 corregidos | Sí |
 | 3. Pipeline y Release | Capturas 09 y 10 | Sí (17/12/2026) |
 | 4. Respaldo y reversión | Simulacro local y reversión en Actions (captura 12) | Sí |
-| 5. Escenario con usuario | CP-21 | ✍ |
+| 5. Escenario con usuario | CP-21, no ejecutado | No ✍ |
 
 **Decisión:** ✍ Aceptada / Aceptada con observaciones / Rechazada
 Usuario que acepta: ✍ ________ · Estudiante: ✍ ________ · Fecha: ✍ ________

@@ -133,13 +133,14 @@ Se usó un asistente de IA (Claude, de Anthropic) como apoyo para:
 - no se inventaron entrevistas, resultados, commits de terceros ni contribuciones;
 - lo que depende de personas o de GitHub está marcado con ✍ y queda a cargo del estudiante.
 
-**Verificación del estudiante:** ✍ Describe en tus palabras qué revisaste y entendiste. Por ejemplo:
-- leíste el código de los patrones;
-- volviste a ejecutar `probar.sh` en tu equipo;
-- revisaste los requisitos;
-- corregiste algo.
+**Verificación del estudiante.** Lo que hice yo:
+- Usé el sistema en mi computadora y lo grabé en el video: entré como barista y como gerente, registré, entregué y
+  cancelé pedidos, registré y consulté un cliente y revisé el reporte de ventas.
+- Entrevisté a José Manuel Carpio Peña por WhatsApp (captura en `Entrevistas/Evidencias/entrevista-2.png`).
+- Autoricé las aportaciones a mis compañeros, la integración de los PR #9 y #10 y la publicación de la v1.0.0.
 
-Explica también qué cambiaste respecto a lo propuesto.
+✍ Falta que la estudiante agregue, con sus palabras, qué partes del código y los documentos leyó, qué entendió y qué
+cambió respecto a lo propuesto.
 
 Las conclusiones de la §11 se redactaron con apoyo de IA a partir de lo realizado en el proyecto. La estudiante
 las revisa y ajusta para que reflejen su experiencia antes de entregar.

@@ -10,7 +10,7 @@
 | Personas y escenarios | Sí, **simulados** | Tres personas construidas a partir del análisis documental (§2) |
 | Análisis de normas | Sí | OWASP ASVS 4.0 y Top 10, Ley Federal de Protección de Datos Personales (§4) |
 | Prototipado | Sí | Interfaz implementada y recorrida con navegador automatizado (Prototipos/) |
-| Entrevista estructurada con usuarios reales (compañeros de clase como clientes de cafetería) | **Sí, 16/12/2026, 2 personas** | Respuestas textuales en el Anexo A; guía en `Entrevistas/Guia_de_Entrevista.md`; capturas en `Entrevistas/Evidencias/` ✍ |
+| Entrevista estructurada con usuarios reales (compañeros de clase como clientes de cafetería) | **Sí, 16/12/2026, 2 personas** | Respuestas textuales en el Anexo A; guía en `Entrevistas/Guia_de_Entrevista.md`; captura de una de las dos en `Entrevistas/Evidencias/`; falta la otra ✍ |
 
 > **Declaración.** No se inventaron entrevistas. Las personas de §2 son arquetipos ficticios y así se marcan en
 > todo el proyecto. Las dos entrevistas del Anexo A son reales y se transcriben tal como se recibieron. La prueba
@@ -98,7 +98,7 @@ Respondieron dos. Las respuestas se copian **textualmente**, tal como llegaron.
 | Nombre | Jocelyn Lara Jiménez | José Manuel Carpio Peña |
 | Fecha | 16/12/2026 | 16/12/2026 |
 | Medio | Mensaje de WhatsApp | Mensaje de WhatsApp |
-| Evidencia | `Entrevistas/Evidencias/entrevista-1.png` ✍ | `Entrevistas/Evidencias/entrevista-2.png` ✍ |
+| Evidencia | `Entrevistas/Evidencias/entrevista-1.png` ✍ | `Entrevistas/Evidencias/entrevista-2.png` (respuestas) y `entrevista-2-preguntas.png` |
 
 | # | Pregunta | Jocelyn Lara Jiménez | José Manuel Carpio Peña |
 |---|---|---|---|

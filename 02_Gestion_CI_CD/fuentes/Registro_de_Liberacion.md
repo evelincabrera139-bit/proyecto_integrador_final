@@ -48,6 +48,6 @@ contraseñas y pipeline CI/CD.
 
 <table class="firma">
 <tr><th>Rol</th><th>Nombre</th><th>Decisión</th><th>Fecha</th></tr>
-<tr><td>Responsable técnico (estudiante)</td><td>✍</td><td>✍ Liberar / No liberar</td><td>✍</td></tr>
+<tr><td>Responsable técnico (estudiante)</td><td>Evelin Cabrera Cabello</td><td>Liberar</td><td>17/12/2026</td></tr>
 <tr><td>Usuario / aceptación</td><td>✍</td><td>✍</td><td>✍</td></tr>
 </table>
