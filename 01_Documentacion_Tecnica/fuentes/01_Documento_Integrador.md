@@ -63,11 +63,11 @@ sin internet ni licencias, con calidad verificable.
 | Requisitos verificados | % de requisitos cubiertos por una prueba que pasó | 23 de 24 (95.8 %); RNF-10 pendiente con usuario |
 | Calidad interna | Advertencias de compilación y Javadoc; regla de capas | 0 advertencias; regla cumplida |
 | Rendimiento | p95 de /api/menu < 200 ms; arranque < 3 s | 48 ms; 3 ms (equipo de desarrollo) |
-| CI/CD | Pipeline con 7 etapas + reversión | Configurado y probado localmente; primera ejecución en GitHub con un control de calidad fallido, corrección en revisión ✍ |
+| CI/CD | Pipeline con 7 etapas + reversión | Configurado y probado localmente; pipeline en verde en GitHub Actions el 17/12/2026, después de corregir un fallo de Javadoc |
 
 ## 4. Metodología
 - Proceso iterativo e incremental inspirado en Scrum, con un backlog priorizado (MoSCoW) y dos iteraciones.
-- Flujo de trabajo *GitHub Flow*: ramas, PR con revisión y checks obligatorios.
+- Flujo de trabajo *GitHub Flow*: ramas, PR con revisión y checks del pipeline.
 
 Ver *02_Vision_y_Planeacion/Plan_del_Proyecto.pdf*.
 
@@ -98,12 +98,12 @@ Ver *Patrones_y_Calidad_Interna.pdf*.
 ## 8. Construcción, pruebas y calidad
 - Java 17, compilado con `-Xlint:all -Werror` y Javadoc sin advertencias.
 - 53 pruebas JUnit: unitarias, integración con el servidor real, seguridad con reloj simulado y rendimiento.
-- 25 casos de prueba trazados a requisitos en *Registro_de_Calidad.xlsx*, que tiene 11 hojas e indicadores calculados con fórmulas.
+- 26 casos de prueba trazados a requisitos en *Registro_de_Calidad.xlsx*, que tiene 11 hojas e indicadores calculados con fórmulas.
 
 Resultados reales:
-- 24 casos ejecutados y aprobados.
+- 25 casos ejecutados y aprobados.
 - 1 caso no ejecutado: CP-21, que requiere una persona real.
-- 4 defectos registrados y corregidos, entre ellos un fallo controlado que demuestra que el pipeline bloquea la liberación.
+- 6 defectos registrados y corregidos, entre ellos dos que encontró un compañero y un fallo controlado que demuestra que el pipeline bloquea la liberación.
 
 ## 9. CI/CD, liberación y mantenimiento
 - El pipeline `.github/workflows/ci-cd.yml` tiene estas etapas:
@@ -114,7 +114,8 @@ Resultados reales:
   - reversión manual.
 - Los mismos scripts se ejecutaron localmente y sus registros están en `02_Gestion_CI_CD/Evidencias_de_Ejecucion/locales/`.
 - Se ejecutó un simulacro real de respaldo, reversión y restauración.
-- Primera ejecución en GitHub (17/12/2026 UTC): construcción y 53 pruebas correctas; el control de Javadoc falló con Java 17 y bloqueó el empaquetado. Las demás ejecuciones se generan siguiendo la *Guía de evidencias*.
+- Primera ejecución en GitHub (17/12/2026 UTC): construcción y 53 pruebas correctas; el control de Javadoc falló con Java 17 y bloqueó el empaquetado. Con las aportaciones de José Manuel Carpio Peña (SC-08 y SC-09) `main` quedó en verde.
+- El fallo controlado se repitió en GitHub: con el umbral de PLATA en 250 falló una prueba de 53 y no se empaquetó; al revertirlo, todo pasó. Capturas en `02_Gestion_CI_CD/Evidencias_de_Ejecucion/`.
 - Plan de despliegue, rollback, registro de liberación, acta de aceptación, defectos conocidos, plan de mantenimiento y hoja de ruta en *06_Mantenimiento*.
 
 ## 10. Declaración de uso de inteligencia artificial
@@ -123,7 +124,9 @@ Se usó un asistente de IA (Claude, de Anthropic) como apoyo para:
 - ejecutar localmente las pruebas y los simulacros cuyos registros se incluyen;
 - revisar los proyectos de dos compañeros, preparar las cuatro aportaciones con sus pruebas y publicarlas desde la
   cuenta de la estudiante, con su autorización;
-- tomar las capturas de GitHub de la carpeta de colaboración y redactar el informe y su reflexión.
+- probar, comentar e integrar las dos aportaciones recibidas, ejecutar el fallo controlado y publicar la versión en GitHub, con su autorización;
+- quitar silencio y difuminar datos personales del video que grabó la estudiante;
+- tomar las capturas de GitHub y redactar el informe de colaboración y su reflexión.
 
 **Lo que no se hizo con IA:**
 - no se inventaron entrevistas, resultados, commits de terceros ni contribuciones;
@@ -157,13 +160,13 @@ regresión.
 
 **CI/CD.** El pipeline hace más que compilar: si una prueba falla, ya no se empaqueta ni se publica la versión. Lo
 comprobé con un cambio a propósito. Bajé el umbral del nivel PLATA de 300 a 250 puntos, la prueba de niveles
-falló y la etapa de empaquetado ya no se ejecutó. Al revertir el cambio todo volvió a verde. Ese ejercicio, que hice
-en mi computadora, me enseñó que las pruebas automáticas cuidan la versión que llega al usuario.
+falló y la etapa de empaquetado ya no se ejecutó. Al revertir el cambio todo volvió a verde. Ese ejercicio, primero
+en local y después en GitHub, me enseñó que las pruebas automáticas cuidan la versión que llega al usuario.
 
 Después, al subir el proyecto a GitHub, ocurrió un fallo que no planeé. Las 53 pruebas pasaron, pero el control de
 calidad encontró advertencias en el Javadoc que no habían salido en la revisión local, porque el pipeline usa Java 17
-y la revisión se había hecho con Java 21. El paquete no se creó. José Manuel me envió la corrección, que estoy
-revisando. Entendí que no basta con que funcione en mi máquina.
+y la revisión se había hecho con Java 21. El paquete no se creó. José Manuel me envió la corrección y,
+al integrarla, el pipeline quedó en verde. Entendí que no basta con que funcione en mi máquina.
 
 **Lo que aprendí de las entrevistas.** Entrevisté a dos compañeros, Jocelyn Lara Jiménez y José Manuel Carpio
 Peña, como clientes de cafetería, y sus respuestas cambiaron cosas del sistema:

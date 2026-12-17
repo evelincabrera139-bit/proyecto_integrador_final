@@ -176,7 +176,7 @@ RESULTADOS["CP-22"] = ("Pasó", _E["fecha"], "02_Gestion_CI_CD/Evidencias_de_Eje
 # Defectos reales encontrados durante el desarrollo: (id, título, severidad, requisito, detectado en, estado, corrección, prueba posterior)
 DEFECTOS = [
     ("DEF-01", "Bajar el umbral de PLATA a 250 rompe la regla de niveles (fallo controlado del pipeline)", "Alta", "RF-05",
-     "Prueba LealtadTest.nivelesEnSusLimites (local 16/12/2026; ✍ en GitHub Actions)", "Corregido (revertido)",
+     "Prueba LealtadTest.nivelesEnSusLimites (local 16/12/2026; GitHub Actions 17/12/2026, PR #14)", "Corregido (revertido)",
      "git revert del cambio; pipeline en verde. Ver Guía de evidencias, pasos 4 y 5.",
      "LealtadTest.nivelesEnSusLimites vuelve a pasar (53/53)"),
     ("DEF-02", "El control de XSS de calidad.sh marcaba 'innerHTML' dentro de un comentario (falso positivo)", "Baja", "RNF-08",
@@ -185,6 +185,12 @@ DEFECTOS = [
      "Prueba del paquete instalado (--cambiar-contrasena)", "Corregido", "Lanzadores con -Dstdout.encoding=UTF-8 (commit 06d8598).", "--cambiar-contrasena en el paquete instalado muestra acentos correctos"),
     ("DEF-04", "El control de dependencias de calidad.sh truncaba el nombre del import y no detectaba bibliotecas externas", "Media", "RNF-09",
      "Revisión del script de calidad", "Corregido", "Se compara la línea completa del import.", "calidad.sh 6/6 OK"),
+    ("DEF-05", "No compila en Windows si la ruta de la carpeta tiene espacios, ni en Git Bash", "Alta", "RNF-09",
+     "Revisión de José Manuel Carpio Peña (PR #9, 17/12/2026)", "Corregido", "Rutas relativas en las listas de fuentes y C:/ en Git Bash (SC-08).",
+     "Compila con compilar.sh y compilar.bat en una carpeta con espacios (Windows 11); 53/53 pruebas"),
+    ("DEF-06", "El control de Javadoc falla con Java 17 y bloquea el empaquetado", "Media", "RNF-08",
+     "Primera ejecución en GitHub Actions y revisión de José Manuel Carpio Peña (PR #10, 17/12/2026)", "Corregido", "@param en 10 constructores compactos (SC-09).",
+     "calidad.sh 6/6 OK en GitHub Actions con Java 17"),
 ]
 
 DEFECTOS_CONOCIDOS = [
@@ -203,8 +209,17 @@ CAMBIOS = [
     ("SC-07", "Teléfono del cliente opcional al registrarse", "Entrevistas del 16/12/2026: ningún entrevistado daría los tres datos (H-05)", "Fachada (validación), formulario, esquema SQL, manual y pruebas", "Aprobado e integrado", "5240b3c"),
     ("SC-06", "Fotos de productos en el menú, página de créditos, banner e infografía", "Facilitar reconocer los productos en caja (RNF-10) y presentar el proyecto", "Interfaz web, servidor de estáticos (lista blanca), manual y documentos", "Aprobado e integrado", "d53e865"),
     ("SC-03", "Pipeline CI/CD con liberación, despliegue y reversión", "Liberar de forma repetible y bloquear defectos", "Repositorio (.github)", "Aprobado e integrado", "7aca856"),
-    ("SC-04", "Corregir codificación de la consola en los lanzadores", "DEF-03", "Scripts de instalación", "Aprobado e integrado", "06d8598"),
+    ("SC-04", "Corrección del fallo controlado del pipeline (DEF-01)", "Demostrar que el pipeline bloquea una liberación defectuosa", "Regla de negocio, solo en la rama demo/fallo-controlado", "Ejecutado; PR cerrado sin integrar", "d239c47 / b918580"),
+    ("SC-08", "Compilar en Windows con espacios en la ruta, y en Git Bash", "DEF-05", "Scripts de compilación", "Aprobado e integrado", "merge 50ea376"),
+    ("SC-09", "Documentar los parámetros de 10 constructores compactos", "DEF-06: el pipeline no empaquetaba con Java 17", "Solo comentarios de 10 clases", "Aprobado e integrado", "merge c5aa9a9"),
 ]
+
+# Issue o PR de cada cambio; los que no aparecen son anteriores a publicar el repositorio.
+ISSUES_Y_PR = {"SC-01": "Issue #11", "SC-02": "Issue #12", "SC-04": "Issue #13 / PR #14", "SC-08": "PR #9", "SC-09": "PR #10"}
+
+# Ejecución completa en GitHub Actions (Java 17, Ubuntu) que repite las pruebas automatizadas y los controles de calidad.
+EJECUCION_CI = "Pasó · 17/12/2026 · ejecución 50124530820"
+CASOS_FUERA_DE_CI = {"CP-20", "CP-21", "CP-22"}
 
 # (id, riesgo, probabilidad, impacto, mitigación, estado, verificación de la mitigación)
 RIESGOS = [
@@ -213,7 +228,7 @@ RIESGOS = [
     ("R-02", "Contraseñas conocidas o publicadas permiten entrar al sistema", "Alta", "Alto", "Semilla sin contraseñas; aviso al arrancar; asignación con --cambiar-contrasena; hash PBKDF2", "Cerrado",
      "CP-26 (SeguridadTest.sinContrasenaAsignadaNadieEntra) OK; búsqueda en el repositorio sin contraseñas utilizables"),
     ("R-03", "Una liberación con defectos llega a la caja", "Media", "Alto", "Pipeline bloquea si fallan pruebas o calidad; reversión manual probada; SHA-256", "Abierto (mitigado)",
-     "Fallo controlado DEF-01 reproducido localmente (53 pruebas, 1 falla); ✍ captura de la ejecución bloqueada en GitHub"),
+     "Fallo controlado DEF-01: 53 pruebas, 1 falla, local y en GitHub Actions (ejecución 50125091800); empaquetado bloqueado"),
     ("R-04", "El equipo de caja no tiene Java 17", "Media", "Medio", "Requisito en el Plan de Despliegue; verificación previa java -version", "Abierto",
      "Lista de verificación previa del Plan de Despliegue; pipeline instala desde el ZIP en un equipo limpio con Java 17"),
     ("R-05", "Requisitos validados solo con personas simuladas", "Media", "Medio", "Entrevistas reales con compañeros (guía de entrevista) y prueba CP-21", "Abierto (mitigado)",

@@ -2,8 +2,7 @@
 
 ![The Bear · Sistema de cafetería](imagenes/banner.jpg)
 
-![CI/CD](https://github.com/USUARIO/REPOSITORIO/actions/workflows/ci-cd.yml/badge.svg)
-<!-- ✍ Cambia USUARIO/REPOSITORIO por los tuyos para que la insignia muestre el estado real del pipeline -->
+![CI/CD](https://github.com/evelincabrera139-bit/proyecto_integrador_final/actions/workflows/ci-cd.yml/badge.svg?branch=main)
 
 | | |
 |---|---|
@@ -74,13 +73,13 @@ El sistema **se entrega sin contraseñas**: antes del primer uso se asignan con 
 
 ## Estado honesto de las evidencias
 
-| Hecho y verificado (16/12/2026) | Pendiente del estudiante (✍) |
+| Hecho y verificado (al 17/12/2026) | Pendiente del estudiante (✍) |
 |---|---|
-| Código, 53 pruebas en verde, 6/6 controles de calidad | Corregir el pipeline: en GitHub falla el control de Javadoc con Java 17 (correcciones recibidas en los PR #9 y #10, en revisión) |
-| Paquete, prueba de humo, simulacro de respaldo y reversión | Issues, PR revisado, ejecución fallida y corregida, release v1.0.0, rollback en Actions |
-| Fallo controlado reproducido localmente | Validación con un usuario real (CP-21) |
-| Documentos, diagramas y Excel con resultados reales | Entrevistas reales ([guía](01_Documentacion_Tecnica/03_Ingenieria_de_Requisitos/Entrevistas/Guia_de_Entrevista.md)) |
-| 4 aportaciones enviadas a 2 compañeros (17/12/2026) | Registrar la respuesta de los compañeros |
+| Código, 53 pruebas en verde y 6/6 controles de calidad, en local y en GitHub Actions con Java 17 | Release v1.0.0 y reversión en Actions |
+| Paquete, prueba de humo, simulacro de respaldo y reversión | Verificación personal (Documento integrador §10) y aceptación de la versión |
+| Issues, PR revisados, fallo controlado y corrección en GitHub ([capturas](02_Gestion_CI_CD/Evidencias_de_Ejecucion)) | Validación con un usuario real (CP-21) |
+| Documentos, diagramas y Excel con resultados reales | Capturas de las 2 entrevistas realizadas ([guía](01_Documentacion_Tecnica/03_Ingenieria_de_Requisitos/Entrevistas/Guia_de_Entrevista.md)) |
+| 4 aportaciones a 2 compañeros: 2 integradas y 2 en revisión; 2 aportaciones recibidas e integradas | Registrar la respuesta de Leonardo |
 
 Nada marcado con ✍ debe llenarse con datos inventados.
 
@@ -91,8 +90,8 @@ aportación en [Aportaciones_Recibidas.md](07_Colaboracion_Tecnica/Aportaciones_
 
 | Compañero(a) | Aportación | Enlace |
 |---|---|---|
-| José Manuel Carpio Peña ([@ManuelPCMX](https://github.com/ManuelPCMX)) | Compilación en Windows con espacios en la ruta y en Git Bash (en revisión) | [PR #9](https://github.com/evelincabrera139-bit/proyecto_integrador_final/pull/9) |
-| José Manuel Carpio Peña ([@ManuelPCMX](https://github.com/ManuelPCMX)) | Javadoc completo para que el pipeline pase en Java 17 (en revisión) | [PR #10](https://github.com/evelincabrera139-bit/proyecto_integrador_final/pull/10) |
+| José Manuel Carpio Peña ([@ManuelPCMX](https://github.com/ManuelPCMX)) | Compilación en Windows con espacios en la ruta y en Git Bash (integrada) | [PR #9](https://github.com/evelincabrera139-bit/proyecto_integrador_final/pull/9) |
+| José Manuel Carpio Peña ([@ManuelPCMX](https://github.com/ManuelPCMX)) | Javadoc completo para que el pipeline pase en Java 17 (integrada) | [PR #10](https://github.com/evelincabrera139-bit/proyecto_integrador_final/pull/10) |
 | _(espacio libre)_ | | |
 | _(espacio libre)_ | | |
 

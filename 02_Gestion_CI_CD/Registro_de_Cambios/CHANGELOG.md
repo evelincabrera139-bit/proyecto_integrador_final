@@ -2,7 +2,7 @@
 
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y versionado semántico.
 
-## [1.0.0] - 2026-12-19
+## [1.0.0] - 2026-12-17
 
 ### Agregado
 - Inicio de sesión del personal con roles BARISTA y GERENTE (RF-01).
@@ -20,6 +20,10 @@ Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y 
 ### Cambiado
 - El teléfono del cliente es opcional (SC-07), según las entrevistas con usuarios del 16/12/2026.
 - El ciclo de vida del pedido usa el patrón State (`FaseDelPedido`) en lugar de `switch` repetidos.
+
+### Corregido
+- La compilación funciona en Windows aunque la ruta de la carpeta tenga espacios, y también en Git Bash (SC-08, aportación de José Manuel Carpio Peña, PR #9).
+- El control de Javadoc pasa con Java 17, la versión que usa el pipeline (SC-09, aportación de José Manuel Carpio Peña, PR #10).
 
 ### Seguridad
 - Contraseñas con PBKDF2-HMAC-SHA256, bloqueo tras 5 intentos, sesión de 30 minutos, cabeceras de seguridad y protección CSRF.

@@ -1,0 +1,140 @@
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	﻿2026-12-17T18:22:59.4736644Z ##[group]Run ./scripts/probar.sh
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.4736912Z ^[[36;1m./scripts/probar.sh^[[0m
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.4755166Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.4755429Z env:
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.4755577Z   JAVA_VERSION: 17
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.4755938Z   JAVA_HOME: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.4756303Z   JAVA_HOME_17_X64: /opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.4756582Z ##[endgroup]
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.4941674Z === Ejecutando pruebas JUnit ===
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:22:59.5768123Z JUnit version 4.13.2
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2649321Z ......................E..2026-12-17 18:23:00 WARNING com.thebear.cafeteria.dominio.pedidos.PublicadorPedidos: Un oyente falló al procesar el pedido P-0009
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2654590Z java.lang.IllegalStateException: Fallo simulado
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2655847Z 	at com.thebear.cafeteria.dominio.ReportesYObservadoresTest.lambda$correoSimuladoYTolerancia$0(ReportesYObservadoresTest.java:98)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2657181Z 	at com.thebear.cafeteria.dominio.pedidos.PublicadorPedidos.publicar(PublicadorPedidos.java:45)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2658157Z 	at com.thebear.cafeteria.dominio.ReportesYObservadoresTest.avanzar(ReportesYObservadoresTest.java:69)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2659303Z 	at com.thebear.cafeteria.dominio.ReportesYObservadoresTest.correoSimuladoYTolerancia(ReportesYObservadoresTest.java:105)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2660563Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2661446Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2662455Z 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2663276Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2663976Z 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2664821Z 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2665658Z 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2666496Z 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2667366Z 	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2668109Z 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2668847Z 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2669574Z 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2670519Z 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2671361Z 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2672070Z 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2672685Z 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2673316Z 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2674055Z 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2674707Z 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2675342Z 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2675965Z 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2676528Z 	at org.junit.runners.Suite.runChild(Suite.java:128)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2677052Z 	at org.junit.runners.Suite.runChild(Suite.java:27)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2677607Z 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2678222Z 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2678879Z 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2680115Z 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2681185Z 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2682022Z 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2682649Z 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2683231Z 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2683767Z 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2684315Z 	at org.junit.runner.JUnitCore.runMain(JUnitCore.java:77)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2684861Z 	at org.junit.runner.JUnitCore.main(JUnitCore.java:36)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2685263Z 
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2686173Z 2026-12-17 18:23:00 WARNING com.thebear.cafeteria.dominio.pedidos.PublicadorPedidos: Un oyente falló al procesar el pedido P-0009
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2687030Z java.lang.IllegalStateException: Fallo simulado
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2687946Z 	at com.thebear.cafeteria.dominio.ReportesYObservadoresTest.lambda$correoSimuladoYTolerancia$0(ReportesYObservadoresTest.java:98)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2689049Z 	at com.thebear.cafeteria.dominio.pedidos.PublicadorPedidos.publicar(PublicadorPedidos.java:45)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2690221Z 	at com.thebear.cafeteria.dominio.ReportesYObservadoresTest.avanzar(ReportesYObservadoresTest.java:69)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2691361Z 	at com.thebear.cafeteria.dominio.ReportesYObservadoresTest.correoSimuladoYTolerancia(ReportesYObservadoresTest.java:105)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2692357Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2693244Z 	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2694322Z 	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2695190Z 	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2695961Z 	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2696782Z 	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2697590Z 	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2698403Z 	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2699151Z 	at org.junit.rules.ExternalResource$1.evaluate(ExternalResource.java:54)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2699985Z 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2700756Z 	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2701454Z 	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2702150Z 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2702943Z 	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2703982Z 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2704602Z 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2705266Z 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2706017Z 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2706652Z 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2707393Z 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2708053Z 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2708672Z 	at org.junit.runners.Suite.runChild(Suite.java:128)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2709222Z 	at org.junit.runners.Suite.runChild(Suite.java:27)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2710040Z 	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2711109Z 	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2711730Z 	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2712480Z 	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2713086Z 	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2713691Z 	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2714278Z 	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2714833Z 	at org.junit.runner.JUnitCore.run(JUnitCore.java:137)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2715338Z 	at org.junit.runner.JUnitCore.run(JUnitCore.java:115)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2715869Z 	at org.junit.runner.JUnitCore.runMain(JUnitCore.java:77)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2716371Z 	at org.junit.runner.JUnitCore.main(JUnitCore.java:36)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2716689Z 
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2790923Z ..2026-12-17 18:23:00 WARNING thebear.auditoria: Reporte de ventas DENEGADO a Barista (BARISTA)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2820694Z 2026-12-17 18:23:00 WARNING thebear.auditoria: Reporte de ventas DENEGADO a null
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:00.2821415Z 2026-12-17 18:23:00 INFO thebear.auditoria: Reporte de ventas del 2026-12-15 consultado por Gerente (GERENTE)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:01.0372218Z .2026-12-17 18:23:01 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:01.4902176Z .2026-12-17 18:23:01 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:01.8096410Z .2026-12-17 18:23:01 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:02.1253735Z .2026-12-17 18:23:02 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:02.4335515Z .2026-12-17 18:23:02 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:02.6079378Z 2026-12-17 18:23:02 WARNING thebear.auditoria: Reporte de ventas DENEGADO a Ana Torres (BARISTA)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:02.6522522Z 2026-12-17 18:23:02 INFO thebear.auditoria: Inicio de sesión: marta.gerente
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:02.6539299Z 2026-12-17 18:23:02 INFO thebear.auditoria: Reporte de ventas del 2026-12-15 consultado por Marta Ríos (GERENTE)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:02.7011878Z .2026-12-17 18:23:02 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:02.7511336Z .2026-12-17 18:23:02 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:03.2268152Z .2026-12-17 18:23:03 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:03.2361038Z .2026-12-17 18:23:03 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:03.2868629Z 2026-12-17 18:23:03 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:03.3340719Z .2026-12-17 18:23:03 WARNING com.thebear.cafeteria.SistemaCafeteria: El usuario ana.barista no tiene contraseña y no podrá entrar. Asígnela con: --cambiar-contrasena ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:03.3342608Z 2026-12-17 18:23:03 WARNING com.thebear.cafeteria.SistemaCafeteria: El usuario marta.gerente no tiene contraseña y no podrá entrar. Asígnela con: --cambiar-contrasena marta.gerente
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5548918Z [RNF] arranque=2 ms; GET /api/menu p95=43 ms (100 peticiones)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5786253Z ......2026-12-17 18:23:07 WARNING thebear.auditoria: Inicio de sesión fallido: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5792870Z 2026-12-17 18:23:07 WARNING thebear.auditoria: Inicio de sesión fallido: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5797281Z 2026-12-17 18:23:07 WARNING thebear.auditoria: Inicio de sesión fallido: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5802271Z 2026-12-17 18:23:07 WARNING thebear.auditoria: Inicio de sesión fallido: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5810865Z 2026-12-17 18:23:07 WARNING thebear.auditoria: Inicio de sesión fallido: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5830850Z 2026-12-17 18:23:07 WARNING thebear.auditoria: Intento de acceso a cuenta bloqueada: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5842091Z 2026-12-17 18:23:07 WARNING thebear.auditoria: Intento de acceso a cuenta bloqueada: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5842987Z 2026-12-17 18:23:07 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5852293Z ..2026-12-17 18:23:07 INFO thebear.auditoria: Inicio de sesión: marta.gerente
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5856919Z 2026-12-17 18:23:07 INFO thebear.auditoria: Inicio de sesión: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5863819Z 2026-12-17 18:23:07 WARNING thebear.auditoria: Inicio de sesión fallido: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5888706Z 2026-12-17 18:23:07 WARNING thebear.auditoria: Inicio de sesión fallido: nadie
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5889168Z .2026-12-17 18:23:07 WARNING thebear.auditoria: Inicio de sesión fallido: ana.barista
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5911634Z ........
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5923015Z Time: 7.923
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5923654Z There was 1 failure:
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5925710Z 1) nivelesEnSusLimites(com.thebear.cafeteria.dominio.LealtadTest)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5938285Z java.lang.AssertionError: expected:<BRONCE> but was:<PLATA>
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5938868Z 	at org.junit.Assert.fail(Assert.java:89)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5939378Z 	at org.junit.Assert.failNotEquals(Assert.java:835)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5939967Z 	at org.junit.Assert.assertEquals(Assert.java:120)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5940327Z 	at org.junit.Assert.assertEquals(Assert.java:146)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5940829Z 	at com.thebear.cafeteria.dominio.LealtadTest.nivelesEnSusLimites(LealtadTest.java:28)
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5941228Z 
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5941330Z FAILURES!!!
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5941536Z Tests run: 53,  Failures: 1
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.5941684Z 
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.9158330Z Reporte: build/reportes/pruebas.txt
+Ejecutar pruebas JUnit (unitarias, integración, seguridad, rendimiento)	2026-12-17T18:23:07.9166760Z ##[error]Process completed with exit code 1.

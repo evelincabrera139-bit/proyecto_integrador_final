@@ -107,7 +107,7 @@ def backlog():
         ("T-05", "Subir a GitHub, issues, PR revisado, ejecuciones y release v1.0.0", "—", "Must", 3, "Iteración 2", "✍ Pendiente", "Guía de evidencias pasos 1-7"),
         ("T-06", "Validar requisitos y usabilidad con un usuario real (CP-21)", "RNF-10", "Must", 2, "Iteración 2", "✍ Pendiente", "Acta de validación"),
         ("T-07", "Video demostrativo (≤ 3 min, 720p)", "—", "Must", 2, "Iteración 2", "Terminado", "06_Video_Demostrativo/Demostracion.mp4"),
-        ("T-08", "4 contribuciones a repositorios de 2 compañeros", "—", "Must", 3, "Iteración 2", "En curso", "PR #7 y #8 (Berserker), #51 y #52 (SIGSOP-Lab) enviados el 17/12/2026; en espera de revisión. Informe de colaboración"),
+        ("T-08", "4 contribuciones a repositorios de 2 compañeros", "—", "Must", 3, "Iteración 2", "En curso", "PR #7 y #8 (Berserker), #51 y #52 (SIGSOP-Lab) enviados el 17/12/2026; #51 y #52 aprobados e integrados; #7 y #8 en espera de revisión. Informe de colaboración"),
         ("T-09", "respaldar.bat / restaurar.bat para Windows", "RNF-11", "Could", 1, "Versión 1.0.1", "Por hacer", "M-04"),
         ("T-10", "Registrar empleado que atendió el pedido", "DC-01", "Could", 3, "Versión 1.1.0", "Por hacer", "DC-01 cerrado"),
         ("T-11", "Calcular el cambio en efectivo al cobrar (entrevista H-02)", "Nuevo (fuera de alcance 1.0.0)", "Could", 3, "Versión 1.1.0", "Por hacer", "Monto recibido − total = cambio, con validación"),
@@ -182,7 +182,7 @@ def registro():
     for cp in d.CASOS_DE_PRUEBA:
         r = d.RESULTADOS[cp[0]]
         quien = "✍ Estudiante" if r[0] == "No ejecutado" else "Ejecución local con los scripts del proyecto (apoyo de IA)"
-        res.append((cp[0], cp[2], r[1], quien, r[0], r[2], "✍ Resultado en GitHub Actions" if cp[7] not in ("Manual",) else "No aplica", "✍"))
+        res.append((cp[0], cp[2], r[1], quien, r[0], r[2], "No aplica" if cp[0] in d.CASOS_FUERA_DE_CI else d.EJECUCION_CI, "✍"))
     ws = hoja(wb, "Resultados", ["Caso", "Descripción", "Fecha", "Ejecutado por", "Resultado", "Evidencia",
                                  "Ejecución en CI (GitHub Actions)", "Reejecución del estudiante (fecha y resultado)"],
               res, [8, 34, 11, 30, 13, 55, 26, 26])
@@ -208,7 +208,7 @@ def registro():
     lista(ws, "F2:F100", ["Abierto", "Abierto (conocido)", "Corregido", "Corregido (revertido)", "Cerrado"])
 
     hoja(wb, "Gestión de cambios", ["ID", "Cambio", "Motivo", "Impacto", "Estado", "Commit", "Issue / PR"],
-         [c + ("✍",) for c in d.CAMBIOS], [8, 45, 40, 32, 18, 22, 14])
+         [c + (d.ISSUES_Y_PR.get(c[0], "Sin issue (anterior a publicar)"),) for c in d.CAMBIOS], [8, 45, 40, 32, 18, 22, 14])
     hoja(wb, "Riesgos", ["ID", "Riesgo", "Probabilidad", "Impacto", "Mitigación", "Estado", "Verificación"], d.RIESGOS, [7, 40, 12, 10, 50, 16, 55])
 
     acept = [("1. RF Must verificados", "Trazabilidad / Resultados", f'=IF(COUNTIF(Trazabilidad!F2:F14,"No")=0,"Sí","No")'),

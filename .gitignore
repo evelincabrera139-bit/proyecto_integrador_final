@@ -25,3 +25,6 @@ respaldos/
 Thumbs.db
 
 # Archivos grandes que van como artefactos de la release
+
+# Python
+__pycache__/
