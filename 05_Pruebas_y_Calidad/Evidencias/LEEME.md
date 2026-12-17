@@ -8,4 +8,4 @@
 | Simulacro de respaldo y reversión (CP-22) | `../../02_Gestion_CI_CD/Evidencias_de_Ejecucion/locales/simulacro_respaldo_y_reversion.txt` | ✔ |
 | Recorrido de interfaz (CP-20) | `../../01_Documentacion_Tecnica/04_Diseno_de_Software/Prototipos/` | ✔ |
 | Reporte de pruebas de GitHub Actions (17/12/2026, ejecución 50124530820) | `pruebas_github.txt` | ✔ |
-| Prueba de usabilidad con usuario (CP-21) | Guardar aquí notas y tiempo medido (`cp21_usabilidad.md`) | ✍ |
+| Prueba de usabilidad con usuario (CP-21) | `cp21_usabilidad.md`: falló, 5 min reportados, sin grabación | ✔ registrado |

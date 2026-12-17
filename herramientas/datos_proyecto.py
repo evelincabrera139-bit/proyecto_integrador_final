@@ -124,7 +124,7 @@ REQUISITOS_NO_FUNCIONALES = [
      "scripts/calidad.sh (dependencias); pipeline etapa 6"),
     ("RNF-10", "Usabilidad", "Fácil de aprender para personal nuevo.",
      "Una persona nueva registra su primer pedido en ≤ 3 min sin ayuda; todos los campos con etiqueta", ORIGEN_PERSONA + " Ana", "Should",
-     "Prueba con usuario CP-21 (✍ la realiza el estudiante)"),
+     "Prueba con usuario CP-21"),
     ("RNF-11", "Fiabilidad", "Sin pérdida de datos.",
      "Escritura atómica; respaldo y restauración verificados; un archivo dañado no detiene el sistema sin mensaje", ORIGEN_RIESGO, "Must",
      "PersistenciaTest.escrituraSeguraYArchivoDanado; Plan de respaldo"),
@@ -170,7 +170,7 @@ RESULTADOS = {cp[0]: ("Pasó", _E["fecha"], _E["reporte"]) for cp in CASOS_DE_PR
 RESULTADOS["CP-18"] = ("Pasó", _E["fecha"], f"{_E['reporte']} (arranque {_E['arranque_ms']} ms; p95 {_E['p95_ms']} ms)")
 RESULTADOS["CP-25"] = ("Pasó", _E["fecha"], "02_Gestion_CI_CD/Evidencias_de_Ejecucion/locales/calidad_local.txt")
 RESULTADOS["CP-20"] = ("Pasó", _E["fecha"], "01_Documentacion_Tecnica/04_Diseno_de_Software/Prototipos/*.png (12 capturas)")
-RESULTADOS["CP-21"] = ("No ejecutado", "✍", "✍ La realiza el estudiante con una persona real")
+RESULTADOS["CP-21"] = ("Falló", "17/12/2026", "05_Pruebas_y_Calidad/Evidencias/cp21_usabilidad.md: 5 min, meta ≤ 3 min. Reportado por la estudiante, sin grabación; el participante ya había revisado el código")
 RESULTADOS["CP-22"] = ("Pasó", _E["fecha"], "02_Gestion_CI_CD/Evidencias_de_Ejecucion/locales/simulacro_respaldo_y_reversion.txt")
 
 # Defectos reales encontrados durante el desarrollo: (id, título, severidad, requisito, detectado en, estado, corrección, prueba posterior)
@@ -191,6 +191,8 @@ DEFECTOS = [
     ("DEF-06", "El control de Javadoc falla con Java 17 y bloquea el empaquetado", "Media", "RNF-08",
      "Primera ejecución en GitHub Actions y revisión de José Manuel Carpio Peña (PR #10, 17/12/2026)", "Corregido", "@param en 10 constructores compactos (SC-09).",
      "calidad.sh 6/6 OK en GitHub Actions con Java 17"),
+    ("DEF-07", "Registrar un pedido le tomó 5 minutos a un compañero; la meta es ≤ 3 minutos", "Media", "RNF-10",
+     "Prueba CP-21 (reportada el 17/12/2026)", "Abierto", "Pendiente: ubicar el paso lento y simplificarlo (Backlog T-14)", "Repetir CP-21 con una persona nueva y con grabación"),
 ]
 
 DEFECTOS_CONOCIDOS = [
@@ -232,7 +234,7 @@ RIESGOS = [
     ("R-04", "El equipo de caja no tiene Java 17", "Media", "Medio", "Requisito en el Plan de Despliegue; verificación previa java -version", "Abierto",
      "Lista de verificación previa del Plan de Despliegue; pipeline instala desde el ZIP en un equipo limpio con Java 17"),
     ("R-05", "Requisitos validados solo con personas simuladas", "Media", "Medio", "Entrevistas reales con compañeros (guía de entrevista) y prueba CP-21", "Abierto (mitigado)",
-     "2 entrevistas reales el 16/12/2026 (Elicitación, Anexo A): 4 requisitos confirmados y cambio SC-07; ✍ falta la prueba de usabilidad CP-21"),
+     "2 entrevistas reales el 16/12/2026 (Elicitación, Anexo A): 4 requisitos confirmados y cambio SC-07; CP-21 no cumplió la meta (5 min) y se debe repetir con una persona nueva (DEF-07)"),
     ("R-06", "Retraso por la carga de otras materias antes del 19/12/2026", "Media", "Medio", "Cronograma con holgura; evidencias de GitHub en los primeros días", "Abierto",
      "✍ Avance del backlog (hoja Backlog, % de puntos terminados)"),
 ]
@@ -253,7 +255,7 @@ def tablas():
                              [(r[0], r[1], r[2], r[3], r[4], r[5], "Implementado y verificado") for r in REQUISITOS_FUNCIONALES]),
         "rnf": tabla_markdown(["ID", "Categoría", "Requisito", "Métrica (medible)", "Origen", "Prioridad", "Verificación", "Estado"],
                               [(r[0], r[1], r[2], r[3], r[4], r[5], r[6],
-                                "Pendiente de prueba con usuario ✍" if r[0] == "RNF-10" else "Implementado y verificado") for r in REQUISITOS_NO_FUNCIONALES]),
+                                "No cumple la meta: 5 min en CP-21 (DEF-07)" if r[0] == "RNF-10" else "Implementado y verificado") for r in REQUISITOS_NO_FUNCIONALES]),
         "trazabilidad": tabla_markdown(["Requisito", "Caso de uso", "Pruebas automatizadas"],
                                        [(r[0], r[6], r[7]) for r in REQUISITOS_FUNCIONALES]),
         "casos_prueba": tabla_markdown(["ID", "Requisito", "Caso", "Tipo", "Resultado", "Fecha"],

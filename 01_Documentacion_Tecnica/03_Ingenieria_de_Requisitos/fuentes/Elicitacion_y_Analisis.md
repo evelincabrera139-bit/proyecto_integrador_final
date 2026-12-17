@@ -14,7 +14,7 @@
 
 > **Declaración.** No se inventaron entrevistas. Las personas de §2 son arquetipos ficticios y así se marcan en
 > todo el proyecto. Las dos entrevistas del Anexo A son reales y se transcriben tal como se recibieron. La prueba
-> de usabilidad CP-21 (RNF-10) sigue pendiente porque requiere que una persona use el sistema.
+> de usabilidad CP-21 (RNF-10) se reportó el 17/12/2026 y no cumplió la meta (5 minutos; máximo 3); se debe repetir con una persona nueva.
 
 ## 2. Personas simuladas
 

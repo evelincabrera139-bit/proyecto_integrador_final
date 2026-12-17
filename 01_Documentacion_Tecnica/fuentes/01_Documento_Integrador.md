@@ -60,7 +60,7 @@ sin internet ni licencias, con calidad verificable.
 | Objetivo | Indicador | Resultado (16/12/2026) |
 |---|---|---|
 | Producto funcional y reproducible | Compila desde cero con scripts; paquete ZIP instalable | Logrado |
-| Requisitos verificados | % de requisitos cubiertos por una prueba que pasó | 23 de 24 (95.8 %); RNF-10 pendiente con usuario |
+| Requisitos verificados | % de requisitos cubiertos por una prueba que pasó | 23 de 24 (95.8 %); RNF-10 no cumplió la meta (5 min en CP-21) |
 | Calidad interna | Advertencias de compilación y Javadoc; regla de capas | 0 advertencias; regla cumplida |
 | Rendimiento | p95 de /api/menu < 200 ms; arranque < 3 s | 48 ms; 3 ms (equipo de desarrollo) |
 | CI/CD | Pipeline con 7 etapas + reversión | Configurado y probado localmente; 7 etapas en verde en GitHub Actions y Release v1.0.0 publicada (17/12/2026), después de corregir un fallo de Javadoc |
@@ -74,7 +74,7 @@ Ver *02_Vision_y_Planeacion/Plan_del_Proyecto.pdf*.
 ## 5. Ingeniería de requisitos
 - **Elicitación:** análisis documental de los casos de uso CU-04 a CU-17 de la materia, personas **simuladas** (declaradas como tales) y **entrevistas reales** a dos compañeros como clientes (16/12/2026). Las entrevistas confirmaron 4 requisitos y produjeron el cambio SC-07 (teléfono opcional) y dos ideas para el backlog.
 - **Especificación:** 13 requisitos funcionales y 11 no funcionales medibles, con ID, origen, prioridad, criterio de aceptación y estado (*SRS.pdf*), y 11 casos de uso (*Casos_de_Uso.pdf*).
-- **Validación:** lista de verificación, prototipo, casos de prueba y entrevistas. La prueba de usabilidad con un usuario que opere la caja (CP-21) queda pendiente y se registra como riesgo R-05.
+- **Validación:** lista de verificación, prototipo, casos de prueba y entrevistas. La prueba de usabilidad CP-21 no cumplió la meta: un compañero reportó 5 minutos para registrar un pedido, contra 3 como máximo, y le pareció práctico. No hay grabación y ya había revisado el código, así que se debe repetir con una persona nueva (DEF-07, riesgo R-05).
 
 ## 6. Diseño
 - Monolito modular en capas: un servidor HTTP del JDK, una SPA sin bibliotecas y persistencia en JSON con escritura atómica.
@@ -101,9 +101,9 @@ Ver *Patrones_y_Calidad_Interna.pdf*.
 - 26 casos de prueba trazados a requisitos en *Registro_de_Calidad.xlsx*, que tiene 11 hojas e indicadores calculados con fórmulas.
 
 Resultados reales:
-- 25 casos ejecutados y aprobados.
-- 1 caso no ejecutado: CP-21, que requiere una persona real.
-- 6 defectos registrados y corregidos, entre ellos dos que encontró un compañero y un fallo controlado que demuestra que el pipeline bloquea la liberación.
+- 25 de 26 casos aprobados.
+- 1 caso falló: CP-21, usabilidad (5 minutos; meta de 3 o menos).
+- 7 defectos registrados: 6 corregidos y 1 abierto de severidad media (DEF-07, por CP-21). Entre los corregidos hay dos que encontró un compañero y un fallo controlado que demuestra que el pipeline bloquea la liberación.
 
 ## 9. CI/CD, liberación y mantenimiento
 - El pipeline `.github/workflows/ci-cd.yml` tiene estas etapas:

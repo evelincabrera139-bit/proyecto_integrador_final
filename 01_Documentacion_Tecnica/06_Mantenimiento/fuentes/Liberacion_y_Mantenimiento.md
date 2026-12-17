@@ -13,7 +13,7 @@
 | Versión | 1.0.0 (versionado semántico) |
 | Código | `03_Software/` · rama `main` · etiqueta `v1.0.0` |
 | Artefactos | JAR, ZIP instalable y SHA256SUMS en la [Release v1.0.0](https://github.com/evelincabrera139-bit/proyecto_integrador_final/releases/tag/v1.0.0) |
-| Requisitos cubiertos | RF-01 a RF-13 y RNF-01 a RNF-11 (RNF-10 pendiente de prueba con usuario) |
+| Requisitos cubiertos | RF-01 a RF-13 y RNF-01 a RNF-11 (RNF-10 no cumplió la meta de tiempo en CP-21) |
 | Pruebas | 53 automatizadas en verde (16/12/2026) + recorrido de interfaz + simulacro de reversión |
 
 ## 2. Documentos de liberación
@@ -38,13 +38,14 @@ Criterios de aceptación de la versión:
 | Criterio | Evidencia | Cumple |
 |---|---|---|
 | 1. RF *Must* verificados | Registro de Calidad, hojas *Trazabilidad* y *Resultados* | Sí (local, 16/12/2026; GitHub Actions, 17/12/2026) |
-| 2. Sin defectos críticos/altos abiertos | Hoja *Defectos*: DEF-01 a DEF-06 corregidos | Sí |
+| 2. Sin defectos críticos/altos abiertos | Hoja *Defectos*: DEF-01 a DEF-06 corregidos; DEF-07 abierto, de severidad media | Sí |
 | 3. Pipeline y Release | Capturas 09 y 10 | Sí (17/12/2026) |
 | 4. Respaldo y reversión | Simulacro local y reversión en Actions (captura 12) | Sí |
-| 5. Escenario con usuario | CP-21, no ejecutado | No ✍ |
+| 5. Escenario con usuario | CP-21: 5 min reportados, meta ≤ 3 | No |
 
-**Decisión:** ✍ Aceptada / Aceptada con observaciones / Rechazada
-Usuario que acepta: ✍ ________ · Estudiante: ✍ ________ · Fecha: ✍ ________
+**Decisión de la estudiante:** Aceptada con observaciones. RNF-10 no cumplió la meta de tiempo (DEF-07) y falta repetir
+CP-21 con una persona nueva.
+Estudiante: Evelin Cabrera Cabello · Fecha: 17/12/2026 · Usuario que acepta: ✍ ________
 
 > Si no hay un usuario real disponible, se marca «Aceptada con observaciones» explicando qué faltó. No se firma
 > en nombre de otra persona.
@@ -88,7 +89,7 @@ Todo cambio sigue estos pasos:
 
 | Versión | Contenido | Motivación |
 |---|---|---|
-| 1.0.1 | `respaldar.bat`/`restaurar.bat`; corrección de defectos menores | M-04 |
+| 1.0.1 | `respaldar.bat`/`restaurar.bat`; corrección de defectos menores; registro del pedido más rápido (T-14) | M-04, DEF-07 |
 | 1.1.0 | Registrar qué empleado atendió cada pedido (DC-01); dividir la fachada | Auditoría y mantenibilidad |
 | 1.2.0 | Envío real de correo (SMTP) con configuración segura de credenciales (DC-05) | RF-07 completo |
 | 2.0.0 | Migración a base de datos (SQLite o PostgreSQL) con el modelo lógico ya diseñado; varias cajas y sucursales (DC-02, DC-04) | Crecimiento |

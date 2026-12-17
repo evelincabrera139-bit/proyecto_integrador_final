@@ -105,7 +105,7 @@ def backlog():
         ("T-03", "Pipeline CI/CD con liberación, despliegue y reversión", "RNF-08", "Must", 5, "Iteración 2", "Terminado", "YAML válido; scripts ejecutados localmente"),
         ("T-04", "Diagramas, SDD y documentación técnica", "—", "Must", 5, "Iteración 2", "Terminado", "PDF y diagramas generados"),
         ("T-05", "Subir a GitHub, issues, PR revisado, ejecuciones y release v1.0.0", "—", "Must", 3, "Iteración 2", "Terminado", "Issues #11 a #13, PR #9, #10 y #14, Release v1.0.0 (17/12/2026)"),
-        ("T-06", "Validar requisitos y usabilidad con un usuario real (CP-21)", "RNF-10", "Must", 2, "Iteración 2", "✍ Pendiente", "Acta de validación"),
+        ("T-06", "Validar requisitos y usabilidad con un usuario real (CP-21)", "RNF-10", "Must", 2, "Iteración 2", "En curso", "CP-21 reportado: 5 min, no cumple (DEF-07); falta repetirlo con una persona nueva y firmar el acta"),
         ("T-07", "Video demostrativo (≤ 3 min, 720p)", "—", "Must", 2, "Iteración 2", "Terminado", "06_Video_Demostrativo/Demostracion.mp4"),
         ("T-08", "4 contribuciones a repositorios de 2 compañeros", "—", "Must", 3, "Iteración 2", "En curso", "PR #7 y #8 (Berserker), #51 y #52 (SIGSOP-Lab) enviados el 17/12/2026; #51 y #52 aprobados e integrados; #7 y #8 en espera de revisión. Informe de colaboración"),
         ("T-09", "respaldar.bat / restaurar.bat para Windows", "RNF-11", "Could", 1, "Versión 1.0.1", "Por hacer", "M-04"),
@@ -113,6 +113,7 @@ def backlog():
         ("T-11", "Calcular el cambio en efectivo al cobrar (entrevista H-02)", "Nuevo (fuera de alcance 1.0.0)", "Could", 3, "Versión 1.1.0", "Por hacer", "Monto recibido − total = cambio, con validación"),
         ("T-12", "Promociones de descuento por producto (entrevista H-04)", "RF-05 (extensión)", "Could", 5, "Versión 1.2.0", "Por hacer", "Descuento configurable para un producto, compatible con el nivel"),
         ("T-13", "Teléfono opcional en el registro de clientes (entrevista H-05, SC-07)", "RF-08", "Must", 1, "Iteración 2", "Terminado", "Prueba de integración: registro sin teléfono 201; teléfono corto 400"),
+        ("T-14", "Hacer más rápido el registro del primer pedido (DEF-07)", "RNF-10", "Should", 3, "Versión 1.0.1", "Por hacer", "CP-21 en ≤ 3 minutos con una persona nueva, con grabación"),
     ]
     ws = hoja(wb, "Backlog", ["ID", "Historia / tarea", "Requisito", "Prioridad (MoSCoW)", "Puntos (estimación)",
                                "Iteración", "Estado", "Criterio de aceptación / evidencia"],
@@ -138,7 +139,7 @@ def registro():
     rf = d.REQUISITOS_FUNCIONALES; rnf = d.REQUISITOS_NO_FUNCIONALES
     req = [(r[0], "Funcional", r[1], r[2], r[3], r[4], r[5], "Implementado y verificado") for r in rf]
     req += [(r[0], "No funcional · " + r[1], r[2], r[3], r[4], r[5], r[3],
-             "✍ Pendiente de prueba con usuario" if r[0] == "RNF-10" else "Implementado y verificado") for r in rnf]
+             "No cumple la meta: 5 min en CP-21 (DEF-07)" if r[0] == "RNF-10" else "Implementado y verificado") for r in rnf]
     hoja(wb, "Requisitos", ["ID", "Tipo", "Requisito", "Descripción / métrica", "Origen", "Prioridad",
                             "Criterio de aceptación", "Estado"], req, [9, 20, 28, 50, 32, 10, 55, 22], primera=True)
 
@@ -181,7 +182,7 @@ def registro():
     res = []
     for cp in d.CASOS_DE_PRUEBA:
         r = d.RESULTADOS[cp[0]]
-        quien = "✍ Estudiante" if r[0] == "No ejecutado" else "Ejecución local con los scripts del proyecto (apoyo de IA)"
+        quien = "José Manuel Carpio Peña (reportado por la estudiante)" if cp[0] == "CP-21" else "Ejecución local con los scripts del proyecto (apoyo de IA)"
         res.append((cp[0], cp[2], r[1], quien, r[0], r[2], "No aplica" if cp[0] in d.CASOS_FUERA_DE_CI else d.EJECUCION_CI, "✍"))
     ws = hoja(wb, "Resultados", ["Caso", "Descripción", "Fecha", "Ejecutado por", "Resultado", "Evidencia",
                                  "Ejecución en CI (GitHub Actions)", "Reejecución del estudiante (fecha y resultado)"],
@@ -216,7 +217,7 @@ def registro():
              ("3. Pipeline completo y Release publicada", "Capturas 09 y 10 (17/12/2026)", "Sí"),
              ("4. Respaldo y reversión probados", "Simulacro local y reversión en Actions (captura 12)", "Sí"),
              ("5. Escenario con usuario (CP-21)", "Resultados CP-21", '=IF(INDEX(Resultados!E2:E100,MATCH("CP-21",Resultados!A2:A100,0))="Pasó","Sí","No")'),
-             ("Decisión de aceptación", "Liberacion_y_Mantenimiento.pdf §3", "✍"),
+             ("Decisión de aceptación", "Liberacion_y_Mantenimiento.pdf §3", "Aceptada con observaciones (estudiante, 17/12/2026)"),
              ("Usuario que acepta / fecha", "", "✍")]
     hoja(wb, "Aceptación", ["Criterio", "Evidencia", "¿Cumple?"], acept, [42, 40, 16])
 
@@ -232,7 +233,7 @@ def registro():
          "Todos los requisitos funcionales del alcance están implementados", "Faltan requisitos funcionales por implementar"),
         ("Cobertura de trazabilidad (%)", "Requisitos completamente trazados (CU, diseño, prueba que pasó) / requisitos definidos × 100",
          '=COUNTIF(Trazabilidad!$F$2:$F$100,"Sí")', "=COUNTA(Requisitos!$A$2:$A$100)", 1,
-         "Cada requisito está ligado a diseño, código y una prueba aprobada", "Hay requisitos sin prueba aprobada (ver hoja Trazabilidad, columna F = No)"),
+         "Cada requisito está ligado a diseño, código y una prueba aprobada", "Hay requisitos sin prueba aprobada (RNF-10; ver hoja Trazabilidad, columna F = No)"),
         ("Ejecución de pruebas (%)", "Casos ejecutados / casos planificados × 100",
          '=COUNTIF(Resultados!$E$2:$E$100,"Pasó")+COUNTIF(Resultados!$E$2:$E$100,"Falló")', "=COUNTA('Casos de prueba'!$A$2:$A$100)", 1,
          "Se ejecutaron todos los casos planificados", "Hay casos sin ejecutar (ver hoja Resultados: «No ejecutado»)"),
@@ -241,7 +242,7 @@ def registro():
          "Todos los casos ejecutados pasaron", "Hay casos fallidos: revisar la hoja Defectos"),
         ("Verificación no funcional (%)", "RNF verificados / RNF definidos en el alcance × 100",
          f'=COUNTIFS({R},"No funcional*",{E},"Implementado y verificado")', f'=COUNTIF({R},"No funcional*")', 1,
-         "Todos los requisitos no funcionales fueron verificados con su métrica", "Hay RNF pendientes de verificar (RNF-10 requiere una prueba con usuario real)"),
+         "Todos los requisitos no funcionales fueron verificados con su métrica", "Un RNF no cumplió su meta: RNF-10, 5 min en la prueba con usuario (DEF-07)"),
         ("Defectos críticos pendientes", "Número de defectos de severidad Crítica abiertos",
          '=COUNTIFS(Defectos!$C$2:$C$100,"Crítica",Defectos!$F$2:$F$100,"Abierto")', None, None,
          "", ""),

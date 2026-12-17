@@ -38,7 +38,7 @@ contraseñas y pipeline CI/CD.
 | Controles de calidad y seguridad | 6/6 OK | 6/6 OK |
 | Prueba de humo del paquete | OK | OK, en empaquetado, despliegue y operación |
 | Simulacro de respaldo y reversión | OK | Reversión manual OK ([ejecución](https://github.com/evelincabrera139-bit/proyecto_integrador_final/actions/runs/50127119399)); el respaldo solo se probó en local |
-| Prueba de usabilidad con usuario (CP-21) | No ejecutada | — |
+| Prueba de usabilidad con usuario (CP-21) | Falló: 5 min reportados el 17/12/2026 (meta ≤ 3); DEF-07 | — |
 
 ## 5. Defectos conocidos en esta versión
 
