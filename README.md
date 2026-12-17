@@ -69,7 +69,7 @@ El sistema **se entrega sin contraseñas**: antes del primer uso se asignan con 
 | 3 | **Software** | [`03_Software/`](03_Software) — `src`, `tests`, `config`, `database`, `scripts`, [README](03_Software/README.md) |
 | 4 | **Manual de usuario** | [`04_Manual_de_Usuario/Manual_de_Usuario.pdf`](04_Manual_de_Usuario/Manual_de_Usuario.pdf) |
 | 5 | **Pruebas y calidad** | [`05_Pruebas_y_Calidad/Registro_de_Calidad.xlsx`](05_Pruebas_y_Calidad/Registro_de_Calidad.xlsx) (11 hojas) y [`Evidencias/`](05_Pruebas_y_Calidad/Evidencias) |
-| 6 | **Video demostrativo** | `06_Video_Demostrativo/Demostracion.mp4` ✍ (en el repositorio o como archivo de la Release v1.0.0) — [guion](06_Video_Demostrativo/Guion_del_Video.md) |
+| 6 | **Video demostrativo** | [`06_Video_Demostrativo/Demostracion.mp4`](06_Video_Demostrativo/Demostracion.mp4) (2:59, 720p) — [guion](06_Video_Demostrativo/Guion_del_Video.md) |
 | 7 | **Colaboración técnica** | [`07_Colaboracion_Tecnica/`](07_Colaboracion_Tecnica) — informe con 4 aportaciones a 2 proyectos, 2 aportaciones recibidas y evidencias |
 
 ## Estado honesto de las evidencias
@@ -79,7 +79,7 @@ El sistema **se entrega sin contraseñas**: antes del primer uso se asignan con 
 | Código, 53 pruebas en verde, 6/6 controles de calidad | Corregir el pipeline: en GitHub falla el control de Javadoc con Java 17 (correcciones recibidas en los PR #9 y #10, en revisión) |
 | Paquete, prueba de humo, simulacro de respaldo y reversión | Issues, PR revisado, ejecución fallida y corregida, release v1.0.0, rollback en Actions |
 | Fallo controlado reproducido localmente | Validación con un usuario real (CP-21) |
-| Documentos, diagramas y Excel con resultados reales | Entrevistas reales ([guía](01_Documentacion_Tecnica/03_Ingenieria_de_Requisitos/Entrevistas/Guia_de_Entrevista.md)), video |
+| Documentos, diagramas y Excel con resultados reales | Entrevistas reales ([guía](01_Documentacion_Tecnica/03_Ingenieria_de_Requisitos/Entrevistas/Guia_de_Entrevista.md)) |
 | 4 aportaciones enviadas a 2 compañeros (17/12/2026) | Registrar la respuesta de los compañeros |
 
 Nada marcado con ✍ debe llenarse con datos inventados.

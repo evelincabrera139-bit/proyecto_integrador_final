@@ -106,7 +106,7 @@ def backlog():
         ("T-04", "Diagramas, SDD y documentación técnica", "—", "Must", 5, "Iteración 2", "Terminado", "PDF y diagramas generados"),
         ("T-05", "Subir a GitHub, issues, PR revisado, ejecuciones y release v1.0.0", "—", "Must", 3, "Iteración 2", "✍ Pendiente", "Guía de evidencias pasos 1-7"),
         ("T-06", "Validar requisitos y usabilidad con un usuario real (CP-21)", "RNF-10", "Must", 2, "Iteración 2", "✍ Pendiente", "Acta de validación"),
-        ("T-07", "Video demostrativo (≤ 3 min, 720p)", "—", "Must", 2, "Iteración 2", "✍ Pendiente", "06_Video_Demostrativo/Demostracion.mp4"),
+        ("T-07", "Video demostrativo (≤ 3 min, 720p)", "—", "Must", 2, "Iteración 2", "Terminado", "06_Video_Demostrativo/Demostracion.mp4"),
         ("T-08", "4 contribuciones a repositorios de 2 compañeros", "—", "Must", 3, "Iteración 2", "En curso", "PR #7 y #8 (Berserker), #51 y #52 (SIGSOP-Lab) enviados el 17/12/2026; en espera de revisión. Informe de colaboración"),
         ("T-09", "respaldar.bat / restaurar.bat para Windows", "RNF-11", "Could", 1, "Versión 1.0.1", "Por hacer", "M-04"),
         ("T-10", "Registrar empleado que atendió el pedido", "DC-01", "Could", 3, "Versión 1.1.0", "Por hacer", "DC-01 cerrado"),
