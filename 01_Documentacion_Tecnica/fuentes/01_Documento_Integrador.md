@@ -72,9 +72,9 @@ sin internet ni licencias, con calidad verificable.
 Ver *02_Vision_y_Planeacion/Plan_del_Proyecto.pdf*.
 
 ## 5. Ingeniería de requisitos
-- **Elicitación:** análisis documental de los casos de uso CU-04 a CU-17 de la materia, personas **simuladas** (declaradas como tales) y **entrevistas reales** a dos compañeros como clientes (16/12/2026). Las entrevistas confirmaron 4 requisitos y produjeron el cambio SC-07 (teléfono opcional) y dos ideas para el backlog.
+- **Elicitación:** análisis documental de los casos de uso CU-04 a CU-17 de la materia, personas **simuladas** (declaradas como tales) y una **entrevista real** a un compañero como cliente, José Manuel Carpio Peña (16/12/2026). La entrevista confirmó los extras opcionales y el programa de puntos, llevó a que el teléfono sea opcional (SC-07) y dejó dos ideas en el backlog (calcular el cambio en efectivo y promociones por producto). Una segunda respuesta se retiró porque no era una entrevista válida (SC-10).
 - **Especificación:** 13 requisitos funcionales y 11 no funcionales medibles, con ID, origen, prioridad, criterio de aceptación y estado (*SRS.pdf*), y 11 casos de uso (*Casos_de_Uso.pdf*).
-- **Validación:** lista de verificación, prototipo, casos de prueba y entrevistas. La prueba de usabilidad CP-21 no cumplió la meta: un compañero reportó 5 minutos para registrar un pedido, contra 3 como máximo, y le pareció práctico. No hay grabación y ya había revisado el código, así que se debe repetir con una persona nueva (DEF-07, riesgo R-05).
+- **Validación:** lista de verificación, prototipo, casos de prueba y la entrevista registrada; no hubo sesión formal de validación con un usuario. La prueba de usabilidad CP-21 no cumplió la meta: un compañero reportó 5 minutos para registrar un pedido, contra 3 como máximo, y le pareció práctico. No hay grabación y ya había revisado el código, así que se debe repetir con una persona nueva (DEF-07, riesgo R-05).
 
 ## 6. Diseño
 - Monolito modular en capas: un servidor HTTP del JDK, una SPA sin bibliotecas y persistencia en JSON con escritura atómica.
@@ -131,7 +131,7 @@ Se usó un asistente de IA (Claude, de Anthropic) como apoyo para:
 
 **Lo que no se hizo con IA:**
 - no se inventaron entrevistas, resultados, commits de terceros ni contribuciones;
-- lo que depende de personas o de GitHub está marcado con ✍ y queda a cargo del estudiante.
+- lo que dependía de otras personas y no se obtuvo se dejó indicado como pendiente o no realizado.
 
 **Verificación del estudiante.** Lo que hice yo:
 - Usé el sistema en mi computadora y lo grabé en el video: entré como barista y como gerente, registré, entregué y
@@ -139,8 +139,7 @@ Se usó un asistente de IA (Claude, de Anthropic) como apoyo para:
 - Entrevisté a José Manuel Carpio Peña por WhatsApp (captura en `Entrevistas/Evidencias/entrevista-2.png`).
 - Autoricé las aportaciones a mis compañeros, la integración de los PR #9 y #10 y la publicación de la v1.0.0.
 
-✍ Falta que la estudiante agregue, con sus palabras, qué partes del código y los documentos leyó, qué entendió y qué
-cambió respecto a lo propuesto.
+La estudiante explicará en la defensa qué partes revisó, ejecutó y comprendió del trabajo hecho con apoyo de IA.
 
 Las conclusiones de la §11 se redactaron con apoyo de IA a partir de lo realizado en el proyecto. La estudiante
 las revisa y ajusta para que reflejen su experiencia antes de entregar.
@@ -170,15 +169,17 @@ calidad encontró advertencias en el Javadoc que no habían salido en la revisi�
 y la revisión se había hecho con Java 21. El paquete no se creó. José Manuel me envió la corrección y,
 al integrarla, el pipeline quedó en verde. Entendí que no basta con que funcione en mi máquina.
 
-**Lo que aprendí de las entrevistas.** Entrevisté a dos compañeros, Jocelyn Lara Jiménez y José Manuel Carpio
-Peña, como clientes de cafetería, y sus respuestas cambiaron cosas del sistema:
-- Ninguno de los dos daría los tres datos que yo pedía para registrarse. Por eso el teléfono quedó opcional (cambio SC-07).
-- José comentó que una vez no le dieron bien el cambio. Es una necesidad que no había considerado, así que la
-  dejé en el backlog para una siguiente versión.
-- Su respuesta sobre el tiempo de espera me hizo ver que la pregunta estaba mal planteada: uno respondió
-  pensando en el tiempo total hasta recibir su bebida y no en el tiempo en caja.
+**Lo que aprendí de las entrevistas.** Entrevisté por WhatsApp a mi compañero José Manuel Carpio Peña como
+cliente de cafetería, y su respuesta cambió cosas del sistema:
+- Me dijo que para registrarse solo daría su teléfono. Yo pedía nombre, correo y teléfono, así que entendí que
+  estaba pidiendo más datos de los necesarios. Por eso el teléfono quedó opcional (cambio SC-07).
+- Me contó que una vez no le dieron bien el cambio. Es una necesidad que no había considerado, así que la dejé
+  en el backlog para una siguiente versión.
+- Me dijo que le gustaría un descuento en el café normal, no un porcentaje general. También quedó como idea.
 
-La próxima vez haré preguntas más concretas y entrevistaré antes de escribir los requisitos, no después.
+También pedí respuestas a otra compañera, pero no eran una entrevista válida y las quité del proyecto. Me quedo
+con eso: una sola entrevista real vale más que varias que no lo son. La próxima vez haré más entrevistas, con
+preguntas más concretas y desde el inicio del proyecto, no al final.
 
 **Lecciones para el siguiente proyecto.**
 - Empezar con los issues y el backlog desde el primer día, no al final, para que el historial muestre el avance real.

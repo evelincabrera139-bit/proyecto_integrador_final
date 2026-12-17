@@ -45,7 +45,7 @@ Criterios de aceptación de la versión:
 
 **Decisión de la estudiante:** Aceptada con observaciones. RNF-10 no cumplió la meta de tiempo (DEF-07) y falta repetir
 CP-21 con una persona nueva.
-Estudiante: Evelin Cabrera Cabello · Fecha: 17/12/2026 · Usuario que acepta: ✍ ________
+Estudiante: Evelin Cabrera Cabello · Fecha: 17/12/2026 · Usuario que acepta: sin aceptación formal de un usuario externo.
 
 > Si no hay un usuario real disponible, se marca «Aceptada con observaciones» explicando qué faltó. No se firma
 > en nombre de otra persona.

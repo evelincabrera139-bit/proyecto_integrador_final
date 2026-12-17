@@ -34,10 +34,11 @@ liberar la versión 1.0.0, y registrar qué parte se validó con usuarios y qué
 | V-01 | El criterio de RF-06 no decía qué pasa al cancelar un pedido listo | Se agregó «responde 409 con mensaje» |
 | V-02 | Las contraseñas del personal no tenían forma segura de asignarse y no deben publicarse | Cambios SC-02 (`--cambiar-contrasena`) y SC-05 (semilla sin contraseñas) |
 | V-03 | RNF-10 (usabilidad) no puede validarse sin una persona real | Un compañero reportó 5 min (meta ≤ 3): no cumple. DEF-07 abierto, riesgo R-05; repetir con una persona nueva |
-| V-04 | Jocelyn Lara Jiménez y José Manuel Carpio Peña no darían los tres datos que pedía RF-08 | SC-07: teléfono opcional; RF-08 actualizado; prueba de integración agregada |
+| V-04 | José Manuel Carpio Peña no daría los tres datos que pedía RF-08 (solo su teléfono) | SC-07: teléfono opcional; RF-08 actualizado; prueba de integración agregada |
 | V-05 | José Manuel Carpio Peña reporta errores al dar el cambio | Fuera del alcance 1.0.0; backlog T-11 |
-| V-06 | Ambos prefieren descuento en un producto concreto | Backlog T-12; el descuento por nivel se mantiene |
-| V-07 | Las respuestas sobre tiempo de espera fueron ambiguas | Se aclarará la pregunta en la próxima entrevista; RNF-10 sin cambios |
+| V-06 | El entrevistado prefiere un descuento en un producto concreto | Backlog T-12; el descuento por nivel se mantiene |
+| V-07 | La pregunta sobre tiempo de espera mezcla el tiempo en caja y el de preparación | Se aclarará en la próxima entrevista; RNF-10 sin cambios |
+| V-08 | Una de las dos respuestas recibidas no era una entrevista válida | Se retiró (SC-10); queda una entrevista válida |
 
 ## 5. Acta de validación
 
@@ -46,10 +47,11 @@ liberar la versión 1.0.0, y registrar qué parte se validó con usuarios y qué
 
 <table class="firma">
 <tr><th>Rol</th><th>Nombre</th><th>Fecha</th><th>Firma / medio de conformidad</th></tr>
-<tr><td>Usuario (barista o comerciante)</td><td>✍</td><td>✍</td><td></td></tr>
-<tr><td>Estudiante (analista)</td><td>✍</td><td>✍</td><td></td></tr>
+<tr><td>Usuario (barista o comerciante)</td><td colspan="3">No se realizó sesión formal de validación con un usuario</td></tr>
+<tr><td>Estudiante (analista)</td><td>Evelin Cabrera Cabello</td><td>17/12/2026</td><td>Revisión propia</td></tr>
 <tr><td>Docente (revisión)</td><td></td><td></td><td></td></tr>
 </table>
 
-Requisitos confirmados por las entrevistas del 16/12/2026: RF-03, RF-05, RF-10 y RNF-01 (ver V-04 a V-07).
-El acta de arriba se firma cuando se repita CP-21 con una persona nueva en el sistema.
+No se realizó sesión formal de validación con un usuario; la validación se hizo con revisión propia,
+prototipo, casos de prueba y la entrevista registrada (Elicitación, Anexo A).
+Requisitos confirmados por la entrevista del 16/12/2026: RF-03, RF-05, RF-08 y RF-10 (ver V-04 a V-07).

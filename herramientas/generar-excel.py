@@ -127,7 +127,7 @@ def backlog():
     ws.cell(n + 4, 1, "Avance").font = Font(name=FUENTE, bold=True)
     c = ws.cell(n + 4, 5, f'=IF(E{n+2}=0,"No aplica",E{n+3}/E{n+2})')
     c.font = Font(name=FUENTE, bold=True); c.number_format = "0.0%"
-    nota(ws, "Los puntos son la estimación inicial del estudiante (escala de Fibonacci). Las filas amarillas (✍) se actualizan al completarlas.")
+    nota(ws, "Los puntos son la estimación inicial del estudiante (escala de Fibonacci). Las filas se actualizan al completarlas.")
     destino = RAIZ / "01_Documentacion_Tecnica/03_Ingenieria_de_Requisitos/Backlog.xlsx"
     wb.save(destino)
     return destino
@@ -183,7 +183,7 @@ def registro():
     for cp in d.CASOS_DE_PRUEBA:
         r = d.RESULTADOS[cp[0]]
         quien = "José Manuel Carpio Peña (reportado por la estudiante)" if cp[0] == "CP-21" else "Ejecución local con los scripts del proyecto (apoyo de IA)"
-        res.append((cp[0], cp[2], r[1], quien, r[0], r[2], "No aplica" if cp[0] in d.CASOS_FUERA_DE_CI else d.EJECUCION_CI, "✍"))
+        res.append((cp[0], cp[2], r[1], quien, r[0], r[2], "No aplica" if cp[0] in d.CASOS_FUERA_DE_CI else d.EJECUCION_CI, "No reejecutada"))
     ws = hoja(wb, "Resultados", ["Caso", "Descripción", "Fecha", "Ejecutado por", "Resultado", "Evidencia",
                                  "Ejecución en CI (GitHub Actions)", "Reejecución del estudiante (fecha y resultado)"],
               res, [8, 34, 11, 30, 13, 55, 26, 26])
@@ -218,7 +218,7 @@ def registro():
              ("4. Respaldo y reversión probados", "Simulacro local y reversión en Actions (captura 12)", "Sí"),
              ("5. Escenario con usuario (CP-21)", "Resultados CP-21", '=IF(INDEX(Resultados!E2:E100,MATCH("CP-21",Resultados!A2:A100,0))="Pasó","Sí","No")'),
              ("Decisión de aceptación", "Liberacion_y_Mantenimiento.pdf §3", "Aceptada con observaciones (estudiante, 17/12/2026)"),
-             ("Usuario que acepta / fecha", "", "✍")]
+             ("Usuario que acepta / fecha", "", "Sin aceptación formal de un usuario externo")]
     hoja(wb, "Aceptación", ["Criterio", "Evidencia", "¿Cumple?"], acept, [42, 40, 16])
 
     # Indicadores mínimos de la tarea + complementarios: datos (numerador y denominador), fórmula, resultado e interpretación.

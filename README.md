@@ -73,15 +73,15 @@ El sistema **se entrega sin contraseñas**: antes del primer uso se asignan con 
 
 ## Estado honesto de las evidencias
 
-| Hecho y verificado (al 17/12/2026) | Pendiente del estudiante (✍) |
+| Hecho y verificado (al 17/12/2026) | Pendiente o no realizado |
 |---|---|
-| Código, 53 pruebas en verde y 6/6 controles de calidad, en local y en GitHub Actions con Java 17 | Verificación personal (Documento integrador §10) |
-| Paquete, prueba de humo, simulacro de respaldo y reversión | Aceptación de la versión por un usuario |
-| Issues, PR revisados, fallo controlado, Release v1.0.0 y reversión en GitHub ([capturas](02_Gestion_CI_CD/Evidencias_de_Ejecucion)) | Horas reales por iteración (Plan del proyecto §7.1) |
+| Código, 53 pruebas en verde y 6/6 controles de calidad, en local y en GitHub Actions con Java 17 | Verificación personal: la estudiante la explicará en la defensa (Documento integrador §10) |
+| Paquete, prueba de humo, simulacro de respaldo y reversión | Aceptación: con observaciones por la estudiante; sin aceptación formal de un usuario externo |
+| Issues, PR revisados, fallo controlado, Release v1.0.0 y reversión en GitHub ([capturas](02_Gestion_CI_CD/Evidencias_de_Ejecucion)) | No se llevó registro de horas (Plan del proyecto §7.1) |
 | Documentos, diagramas y Excel con resultados reales | Repetir CP-21 con una persona nueva (reportado: 5 min; meta ≤ 3) |
 | 4 aportaciones a 2 compañeros: 2 integradas y 2 en revisión; 2 aportaciones recibidas e integradas | Registrar la respuesta de Leonardo |
 
-Nada marcado con ✍ debe llenarse con datos inventados.
+No se llenó ningún dato con información inventada. Se retiró una entrevista que no era válida (SC-10).
 
 ## Colaboradores
 
@@ -106,8 +106,8 @@ python3 herramientas/generar-excel.py    # Backlog.xlsx y Registro_de_Calidad.xl
 Las fórmulas de los Excel se calculan al abrirlos.
 
 ## Uso de IA
-Se usó un asistente de IA como apoyo, como se declara en el Documento integrador §10. ✍ El estudiante describe
-ahí qué revisó y verificó personalmente.
+Se usó un asistente de IA como apoyo, como se declara en el Documento integrador §10. La estudiante explicará en
+la defensa qué partes revisó, ejecutó y comprendió del trabajo hecho con apoyo de IA.
 
 ## Licencia
 [MIT](LICENSE). Datos y marca ficticios con fines académicos.

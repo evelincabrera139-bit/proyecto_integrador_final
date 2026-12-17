@@ -72,9 +72,8 @@ Proceso **iterativo e incremental** inspirado en Scrum, adaptado a un proyecto i
 
 ![Cronograma](../cronograma.png)
 
-Las tareas marcadas con ✍ dependen del estudiante (GitHub, usuarios reales, compañeros, video). Las fechas de la
-iteración 2 corresponden al historial de commits; las de los antecedentes son aproximadas y el estudiante
-debe ajustarlas a sus fechas reales.
+Las fechas de la iteración 2 corresponden al historial de commits; las de los antecedentes (actividades de
+patrones de la materia) son aproximadas.
 
 ## 6. Tecnologías y justificación
 
@@ -115,7 +114,7 @@ debe ajustarlas a sus fechas reales.
 | Concepto | Estimación |
 |---|---|
 | Tamaño del backlog | Ver la columna «Puntos» de Backlog.xlsx |
-| Esfuerzo registrado | ✍ El estudiante anota sus horas reales por iteración |
+| Esfuerzo registrado | No se llevó registro de horas |
 
 ## 8. Riesgos
 

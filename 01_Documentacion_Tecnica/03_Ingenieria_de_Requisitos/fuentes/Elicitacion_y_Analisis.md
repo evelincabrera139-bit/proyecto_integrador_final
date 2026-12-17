@@ -10,10 +10,10 @@
 | Personas y escenarios | Sí, **simulados** | Tres personas construidas a partir del análisis documental (§2) |
 | Análisis de normas | Sí | OWASP ASVS 4.0 y Top 10, Ley Federal de Protección de Datos Personales (§4) |
 | Prototipado | Sí | Interfaz implementada y recorrida con navegador automatizado (Prototipos/) |
-| Entrevista estructurada con usuarios reales (compañeros de clase como clientes de cafetería) | **Sí, 16/12/2026, 2 personas** | Respuestas textuales en el Anexo A; guía en `Entrevistas/Guia_de_Entrevista.md`; capturas de las respuestas de ambas en `Entrevistas/Evidencias/` |
+| Entrevista estructurada con usuarios reales (compañeros de clase como clientes de cafetería) | **Sí, 16/12/2026, 1 entrevista válida** | Respuestas textuales en el Anexo A; guía en `Entrevistas/Guia_de_Entrevista.md`; capturas de las respuestas de ambas en `Entrevistas/Evidencias/` |
 
 > **Declaración.** No se inventaron entrevistas. Las personas de §2 son arquetipos ficticios y así se marcan en
-> todo el proyecto. Las dos entrevistas del Anexo A son reales y se transcriben tal como se recibieron. La prueba
+> todo el proyecto. La entrevista del Anexo A es real y se transcribe tal como se recibió. Una segunda respuesta se retiró porque no era una entrevista válida (cambio SC-10). La prueba
 > de usabilidad CP-21 (RNF-10) se reportó el 17/12/2026 y no cumplió la meta (5 minutos; máximo 3); se debe repetir con una persona nueva.
 
 ## 2. Personas simuladas
@@ -91,35 +91,39 @@ Ver el SRS. Resumen de origen por requisito:
 ## Anexo A · Registro de entrevistas reales
 
 Se envió la guía de `Entrevistas/Guia_de_Entrevista.md` a compañeros de la materia, como **clientes de cafetería**.
-Respondieron dos. Las respuestas se copian **textualmente**, tal como llegaron.
+Se registra **una entrevista válida**. Las respuestas se copian **textualmente**, tal como llegaron.
 
-| Dato | Entrevistada 1 | Entrevistado 2 |
+| Dato | Entrevistado |
+|---|---|
+| Nombre | José Manuel Carpio Peña |
+| Fecha | 16/12/2026 |
+| Medio | Mensaje de WhatsApp |
+| Evidencia | `Entrevistas/Evidencias/entrevista-2.png` (respuestas) y `entrevista-2-preguntas.png` (preguntas enviadas) |
+
+| # | Pregunta | Respuesta de José Manuel Carpio Peña |
 |---|---|---|
-| Nombre | Jocelyn Lara Jiménez | José Manuel Carpio Peña |
-| Fecha | 16/12/2026 | 16/12/2026 |
-| Medio | Mensaje de WhatsApp | Mensaje de WhatsApp |
-| Evidencia | `Entrevistas/Evidencias/entrevista-1.png` (respuestas) | `Entrevistas/Evidencias/entrevista-2.png` (respuestas) y `entrevista-2-preguntas.png` |
-
-| # | Pregunta | Jocelyn Lara Jiménez | José Manuel Carpio Peña |
-|---|---|---|---|
-| 1 | ¿Qué tan seguido compras en una cafetería y qué es lo que más te molesta al pedir? | «Regular y me molesta que se tarden» | «Una vez a la semana y lo que no suelo pedir es un expreso.» |
-| 2 | ¿Alguna vez te cobraron mal o te dieron mal un pedido? ¿Qué pasó? | «No nada» | «Si no me dieron bien el cambio.» |
-| 3 | ¿Pides extras en tu bebida? ¿Cuántos como máximo? | «Si jarabe y leche 2» | «No pido extras.» |
-| 4 | ¿Usarías un programa de puntos con niveles? ¿Qué descuento te motivaría a volver? | «Talves, el de capuchino» | «Si usaria uno, un descuento seria del cafe normal.» |
-| 5 | ¿Qué datos darías para registrarte? | «Nombre y correo» | «Teléfono.» |
-| 6 | ¿Cuánto tiempo te parece aceptable esperar en caja? | «Mmm no se como 25 min» | «5 minutos y máximo 10.» |
+| 1 | ¿Qué tan seguido compras en una cafetería y qué es lo que más te molesta al pedir? | «Una vez a la semana y lo que no suelo pedir es un expreso.» |
+| 2 | ¿Alguna vez te cobraron mal o te dieron mal un pedido? ¿Qué pasó? | «Si no me dieron bien el cambio.» |
+| 3 | ¿Pides extras en tu bebida? ¿Cuántos como máximo? | «No pido extras.» |
+| 4 | ¿Usarías un programa de puntos con niveles? ¿Qué descuento te motivaría a volver? | «Si usaria uno, un descuento seria del cafe normal.» |
+| 5 | ¿Qué datos darías para registrarte? | «Teléfono.» |
+| 6 | ¿Cuánto tiempo te parece aceptable esperar en caja? | «5 minutos y máximo 10.» |
 
 ### Análisis de las respuestas
 
-| Hallazgo | Respuestas | Efecto en los requisitos |
+| Hallazgo | Respuesta | Efecto en los requisitos |
 |---|---|---|
-| H-01. La espera es la principal molestia | Jocelyn P1 | Confirma RNF-01 (menú en < 200 ms) y RNF-10 (registrar un pedido en ≤ 3 min) |
-| H-02. Hay errores al dar el cambio en efectivo | José P2 | Necesidad nueva **fuera del alcance** 1.0.0 (no hay cobro en caja). Se agrega al backlog como T-11 «Calcular el cambio en efectivo» (*Could*, versión 1.1) |
-| H-03. Los extras se usan, pero pocos | Jocelyn P3 (2 extras), José P3 (ninguno) | Confirma RF-03: extras opcionales con máximo 3 por bebida |
-| H-04. Interés en un programa de puntos | Ambos P4 | Confirma RF-05 y RF-10. Ambos mencionan descuentos en un **producto concreto** (capuchino, café normal), no un porcentaje general. Se registra T-12 «Promociones por producto» (*Could*); el descuento por nivel actual también se aplica a esos productos |
-| H-05. Conflicto sobre los datos personales | Jocelyn P5 (nombre y correo), José P5 (teléfono) | Ninguno quiso dar los tres datos que pedía RF-08. **Cambio SC-07:** el teléfono pasa a ser **opcional**. El correo se mantiene obligatorio porque identifica al cliente y permite buscarlo; un registro solo con teléfono queda para evaluar en la versión 1.1. Refuerza RNF-05 (datos mínimos) |
-| H-06. La espera aceptable varía mucho | Jocelyn P6 (≈25 min), José P6 (5–10 min) | La pregunta resultó ambigua: probablemente se entendió como el tiempo total hasta recibir la bebida. No cambia RNF-10, que mide el registro en caja; la próxima guía preguntará por separado el tiempo en caja y el tiempo de preparación |
+| H-02. Hay errores al dar el cambio en efectivo | P2 | Necesidad nueva **fuera del alcance** 1.0.0 (no hay cobro en caja). Se agrega al backlog como T-11 «Calcular el cambio en efectivo» (*Could*, versión 1.1) |
+| H-03. Los extras deben ser opcionales | P3 (no pide extras) | Confirma RF-03: los extras son opcionales, con máximo 3 por bebida |
+| H-04. Interés en un programa de puntos | P4 | Confirma RF-05 y RF-10. Prefiere un descuento en un **producto concreto** (el café normal), no un porcentaje general. Se registra T-12 «Promociones por producto» (*Could*); el descuento por nivel actual también se aplica a ese producto |
+| H-05. Datos personales mínimos | P5 (solo teléfono) | No daría los tres datos que pedía RF-08. **Cambio SC-07:** el teléfono pasa a ser **opcional** y se piden solo los datos necesarios (RNF-05). El correo se mantiene obligatorio porque identifica al cliente y permite buscarlo; un registro solo con teléfono queda para evaluar en la versión 1.1 |
+| H-06. Tiempo de espera aceptable | P6 (5 a 10 minutos) | El registro en caja debe tomar mucho menos que eso; confirma RNF-10 (≤ 3 min). La próxima guía preguntará por separado el tiempo en caja y el tiempo de preparación |
 
-**Limitación.** Son solo dos entrevistas a compañeros que no trabajan en una cafetería. Sirven para confirmar
-o ajustar requisitos desde el punto de vista del cliente, pero no sustituyen la prueba de usabilidad CP-21
-con alguien que opere la caja.
+(Los hallazgos conservan su numeración original; H-01 se retiró junto con la respuesta no válida.)
+
+**Limitaciones.**
+- Solo se obtuvo **una entrevista válida** con un usuario real. Una segunda respuesta se retiró porque no
+  reflejaba la opinión real de la persona (SC-10).
+- Es un compañero de clase como cliente, no alguien que atienda una cafetería. Sirve para confirmar o ajustar
+  requisitos desde el punto de vista del cliente, pero no sustituye la prueba de usabilidad CP-21.
+- Para la siguiente versión se harán más entrevistas, desde el inicio del proyecto.

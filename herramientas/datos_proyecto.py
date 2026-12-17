@@ -63,7 +63,7 @@ REQUISITOS_FUNCIONALES = [
      "CU-07", "ReportesYObservadoresTest.pantallaAvisaSoloAlEstarListo; correoSimuladoYTolerancia"),
     ("RF-08", "Registrar cliente de lealtad",
      "Registrar nombre, correo único, teléfono opcional (10 a 13 dígitos si se captura) y contraseña con política; se asigna id C-####.",
-     ORIGEN_DOC + " CU-09 Business Delegate; entrevistas reales 16/12/2026 (teléfono opcional, SC-07)", "Must",
+     ORIGEN_DOC + " CU-09 Business Delegate; entrevista real 16/12/2026 (teléfono opcional, SC-07)", "Must",
      "Datos válidos crean el cliente con 0 puntos (BRONCE), con o sin teléfono; correo repetido da 409; teléfono escrito pero inválido o contraseña inválida dan 400 con el campo indicado.",
      "CU-08", "ApiIntegracionTest.registroDeClienteSinDatosSensibles; LealtadTest.politicaDeContrasenas"),
     ("RF-09", "Consultar perfil del cliente",
@@ -208,12 +208,13 @@ CAMBIOS = [
     ("SC-01", "Refactorizar el ciclo de vida del pedido con el patrón State", "Reglas de estado duplicadas en 3 lugares", "Dominio y mapeador; sin cambio visible", "Aprobado e integrado", "776189f / merge 52e7ca5"),
     ("SC-02", "Cambiar contraseñas del personal por línea de comandos", "Asignar contraseñas sin editar archivos ni publicarlas", "Aplicación y persistencia de empleados", "Aprobado e integrado", "c2b3132"),
     ("SC-05", "Entregar la semilla sin contraseñas del personal", "La tarea prohíbe publicar contraseñas (riesgo R-02)", "Semilla, autenticación, pruebas, manual y scripts", "Aprobado e integrado", "55482b1"),
-    ("SC-07", "Teléfono del cliente opcional al registrarse", "Entrevistas del 16/12/2026: ningún entrevistado daría los tres datos (H-05)", "Fachada (validación), formulario, esquema SQL, manual y pruebas", "Aprobado e integrado", "5240b3c"),
+    ("SC-07", "Teléfono del cliente opcional al registrarse", "Entrevista del 16/12/2026: el entrevistado solo daría su teléfono (H-05); pedir los datos mínimos (RNF-05)", "Fachada (validación), formulario, esquema SQL, manual y pruebas", "Aprobado e integrado", "5240b3c"),
     ("SC-06", "Fotos de productos en el menú, página de créditos, banner e infografía", "Facilitar reconocer los productos en caja (RNF-10) y presentar el proyecto", "Interfaz web, servidor de estáticos (lista blanca), manual y documentos", "Aprobado e integrado", "d53e865"),
     ("SC-03", "Pipeline CI/CD con liberación, despliegue y reversión", "Liberar de forma repetible y bloquear defectos", "Repositorio (.github)", "Aprobado e integrado", "7aca856"),
     ("SC-04", "Corrección del fallo controlado del pipeline (DEF-01)", "Demostrar que el pipeline bloquea una liberación defectuosa", "Regla de negocio, solo en la rama demo/fallo-controlado", "Ejecutado; PR cerrado sin integrar", "d239c47 / b918580"),
     ("SC-08", "Compilar en Windows con espacios en la ruta, y en Git Bash", "DEF-05", "Scripts de compilación", "Aprobado e integrado", "merge 50ea376"),
     ("SC-09", "Documentar los parámetros de 10 constructores compactos", "DEF-06: el pipeline no empaquetaba con Java 17", "Solo comentarios de 10 clases", "Aprobado e integrado", "merge c5aa9a9"),
+    ("SC-10", "Retirar una entrevista que no era válida", "La compañera respondió a petición de inventar las respuestas; no refleja su opinión real", "Elicitación, Validación, Documento integrador, README y evidencias", "Aprobado e integrado", "Ver historial (17/12/2026)"),
 ]
 
 # Issue o PR de cada cambio; los que no aparecen son anteriores a publicar el repositorio.
@@ -234,9 +235,9 @@ RIESGOS = [
     ("R-04", "El equipo de caja no tiene Java 17", "Media", "Medio", "Requisito en el Plan de Despliegue; verificación previa java -version", "Abierto",
      "Lista de verificación previa del Plan de Despliegue; pipeline instala desde el ZIP en un equipo limpio con Java 17"),
     ("R-05", "Requisitos validados solo con personas simuladas", "Media", "Medio", "Entrevistas reales con compañeros (guía de entrevista) y prueba CP-21", "Abierto (mitigado)",
-     "2 entrevistas reales el 16/12/2026 (Elicitación, Anexo A): 4 requisitos confirmados y cambio SC-07; CP-21 no cumplió la meta (5 min) y se debe repetir con una persona nueva (DEF-07)"),
+     "1 entrevista real válida el 16/12/2026 (Elicitación, Anexo A): confirma RF-03, RF-05, RF-08 y RF-10 y origina SC-07; otra respuesta se retiró por no ser válida (SC-10); CP-21 no cumplió la meta (5 min) y se debe repetir con una persona nueva (DEF-07)"),
     ("R-06", "Retraso por la carga de otras materias antes del 19/12/2026", "Media", "Medio", "Cronograma con holgura; evidencias de GitHub en los primeros días", "Abierto",
-     "✍ Avance del backlog (hoja Backlog, % de puntos terminados)"),
+     "Avance del backlog al 17/12/2026: 63 de 83 puntos terminados (75.9 %). La iteración 2 solo tiene en curso CP-21 (T-06) y 2 aportaciones en revisión (T-08); lo demás está planeado para versiones futuras"),
 ]
 
 
