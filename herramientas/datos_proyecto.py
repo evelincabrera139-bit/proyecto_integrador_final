@@ -20,6 +20,10 @@ EJECUCION_LOCAL = {
     "p95_ms": 48,
 }
 
+# Reejecución de las pruebas JUnit hecha por la estudiante en su computadora (Windows, probar.bat).
+REEJECUCION_ESTUDIANTE = ("17/12/2026 · OK (53 tests) en Windows con scripts\\windows\\probar.bat · "
+                          "evidencia: 05_Pruebas_y_Calidad/Evidencias/reejecucion-estudiante-2026-12-17.jpg")
+
 ORIGEN_DOC = "Análisis documental (CU de la materia)"
 ORIGEN_PERSONA = "Persona simulada"
 ORIGEN_RIESGO = "Análisis de riesgos"

@@ -136,6 +136,8 @@ Se usó un asistente de IA (Claude, de Anthropic) como apoyo para:
 **Verificación del estudiante.** Lo que hice yo:
 - Usé el sistema en mi computadora y lo grabé en el video: entré como barista y como gerente, registré, entregué y
   cancelé pedidos, registré y consulté un cliente y revisé el reporte de ventas.
+- Ejecuté las 53 pruebas automáticas en mi computadora con Windows el 17/12/2026 y todas pasaron (OK, 53 tests;
+  captura en `05_Pruebas_y_Calidad/Evidencias/reejecucion-estudiante-2026-12-17.jpg`).
 - Entrevisté a José Manuel Carpio Peña por WhatsApp (captura en `Entrevistas/Evidencias/entrevista-2.png`).
 - Autoricé las aportaciones a mis compañeros, la integración de los PR #9 y #10 y la publicación de la v1.0.0.
 

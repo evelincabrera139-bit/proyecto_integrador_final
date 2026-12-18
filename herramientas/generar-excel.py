@@ -183,7 +183,8 @@ def registro():
     for cp in d.CASOS_DE_PRUEBA:
         r = d.RESULTADOS[cp[0]]
         quien = "José Manuel Carpio Peña (reportado por la estudiante)" if cp[0] == "CP-21" else "Ejecución local con los scripts del proyecto (apoyo de IA)"
-        res.append((cp[0], cp[2], r[1], quien, r[0], r[2], "No aplica" if cp[0] in d.CASOS_FUERA_DE_CI else d.EJECUCION_CI, "No reejecutada"))
+        res.append((cp[0], cp[2], r[1], quien, r[0], r[2], "No aplica" if cp[0] in d.CASOS_FUERA_DE_CI else d.EJECUCION_CI,
+                    d.REEJECUCION_ESTUDIANTE if "Test." in cp[7] else "No reejecutada"))
     ws = hoja(wb, "Resultados", ["Caso", "Descripción", "Fecha", "Ejecutado por", "Resultado", "Evidencia",
                                  "Ejecución en CI (GitHub Actions)", "Reejecución del estudiante (fecha y resultado)"],
               res, [8, 34, 11, 30, 13, 55, 26, 26])
